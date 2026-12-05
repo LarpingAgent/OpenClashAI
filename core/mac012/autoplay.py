@@ -8,7 +8,7 @@ import traceback
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-MODES = ('off', 'games', 'wins', 'nonstop')
+MODES = ('off', 'games', 'wins', 'nonstop', 'clan')
 
 class AutoPlay:
 
@@ -253,6 +253,8 @@ class AutoPlay:
         if self._full():
             self.state = 'waiting: Clash AI server is full right now'
             return 5.0
+        if self.mode == 'clan':
+            return self._clan_step(U, C)
         w = U.where(self.serial)
         self._trace(f'home: {len(els)} elements, screen {U.screen_size(self.serial)}; ' + json.dumps({k: w.get(k) for k in ('clear_home', 'menu_open', 'home_top_bar', 'battle_tab', 'popups')}, default=str) + '; buttons ' + self._buttons(els))
         if not w.get('clear_home'):
@@ -314,6 +316,69 @@ class AutoPlay:
             self.state = 'waiting at home'
         return 1.0
     NO_EFFECT_TOLD = 3
+
+    @staticmethod
+    def _has(e: dict, *words: str) -> bool:
+        hay = ' '.join(str(e.get(k) or '') for k in ('label', 'text', 'utext', 'name')) + ' ' + '/'.join(e.get('path') or [])
+        low = hay.lower()
+        return any(w in low for w in words)
+
+    def _clan_buttons(self, els: list, word: str) -> list:
+        return [e for e in els if self._in_button(e) and self._has(e, word)]
+
+    def _clan_step(self, U, C) -> float:
+        """Clan friendly-battle loop: home -> Clan -> Friendly Battle -> Challenge."""
+        els = U.elements(self.serial)
+        w, h = U.screen_size(self.serial)
+        # 1) incoming challenge: accept it
+        accept = self._clan_buttons(els, 'accept')
+        if accept:
+            self.state = 'clan: accepting a challenge'
+            self._tap(U, 'Accept', accept[0]['x'], accept[0]['y'])
+            return 1.5
+        # 2) friendly-battle lobby: Challenge buttons
+        chal = self._clan_buttons(els, 'challenge')
+        exact = [e for e in chal if e.get('text', '').strip().lower() == 'challenge']
+        if exact:
+            chal = exact
+        if chal:
+            # mirror toggle: tap once per lobby visit if present
+            mirror = [e for e in els if self._has(e, 'mirror') and (self._in_button(e) or not (e.get('text') or '').strip())]
+            if mirror and not getattr(self, '_mirror_done', False):
+                self._mirror_done = True
+                self.state = 'clan: mirror on, then challenge'
+                self._tap(U, 'Mirror', mirror[0]['x'], mirror[0]['y'])
+                return 1.2
+            self.state = 'clan: sending a friendly challenge'
+            self._tap(U, 'Challenge', chal[0]['x'], chal[0]['y'])
+            self.battle_try = {'at': time.time(), 'x': chal[0]['x'], 'y': chal[0]['y']}
+            return 2.0
+        # 3) friendly battle entry (clan page) — buttons only, not the title
+        fb = [e for e in els if self._in_button(e) and self._has(e, 'friendly')]
+        if fb:
+            self.state = 'clan: opening Friendly Battles'
+            self._tap(U, 'Friendly Battle', fb[0]['x'], fb[0]['y'])
+            return 1.5
+        # 4) clan tab from home (bottom nav) — prefer labelled, else bottom-right icon
+        clan = [e for e in els if self._has(e, 'clan') and e['y'] > 0.8 * h]
+        if not clan:
+            clan = [e for e in els if self._has(e, 'clan')]
+        if clan:
+            self._mirror_done = False
+            pick = min(clan, key=lambda e: abs(e['x'] - 0.85 * w) + abs(e['y'] - 0.93 * h))
+            self.state = 'clan: opening the Clan tab'
+            self._tap(U, 'Clan', pick['x'], pick['y'])
+            return 1.5
+        # 5) lost: dump once, then go back toward home
+        self._mirror_done = False
+        now = time.time()
+        if now - getattr(self, '_clan_lost_since', 0.0) > 45:
+            self._clan_lost_since = now
+            self._tell('clan mode: no Clan/Friendly/Challenge element found',
+                       f'screen {U.screen_size(self.serial)}; buttons: {self._buttons(els)}')
+        self.state = 'clan: looking for the Clan tab'
+        C.back_to_clear(self.serial)
+        return 2.0
 
     def _retap_after(self) -> float:
         return self.BATTLE_RETAP_S if self.no_effect < self.NO_EFFECT_TOLD else 60.0

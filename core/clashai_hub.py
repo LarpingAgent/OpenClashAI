@@ -20,7 +20,7 @@ LOCAL = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 GEMS = (('off', 'Stop and tell me (a restart costs gems)'), ('all', 'Restart it with my gems, until I stop Play again'), ('total', 'Restart it with my gems, up to a total'))
 GEM_MODES = [m for m, _ in GEMS]
 GEM_TOTALS = (100, 200, 300, 500, 1000, 2000, 5000, 10000)
-AUTO = (('off', 'Off: I start each battle'), ('games', 'Play a number of games, then stop'), ('wins', 'Win a number of games, then stop'), ('nonstop', 'Keep playing without stopping'))
+AUTO = (('off', 'Off: I start each battle'), ('games', 'Play a number of games, then stop'), ('wins', 'Win a number of games, then stop'), ('nonstop', 'Keep playing without stopping'), ('clan', 'Clan friendly battles (mirror)'))
 CAN = 'pay'
 STATUS_ONLY = ('early', 'offers', 'notices', 'moves', 'switches', 'renew', 'player_places', 'any_mode')
 
