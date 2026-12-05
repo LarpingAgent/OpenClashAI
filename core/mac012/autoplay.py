@@ -326,53 +326,74 @@ class AutoPlay:
     def _clan_buttons(self, els: list, word: str) -> list:
         return [e for e in els if self._in_button(e) and self._has(e, word)]
 
+    def _clan_fresh(self, e: dict, cooldown: float=20.0) -> bool:
+        """True if we haven't just tapped this same spot — avoids re-tapping
+        a label that opens nothing (e.g. a screen title that says 'Friendly')."""
+        last = getattr(self, '_last_clan_tap', None)
+        if last and abs(e['x'] - last[1]) < 8 and abs(e['y'] - last[2]) < 8 and time.time() - last[0] < cooldown:
+            return False
+        return True
+
+    def _clan_tap(self, U, what: str, e: dict) -> None:
+        self._last_clan_tap = (time.time(), e['x'], e['y'])
+        self._tap(U, what, e['x'], e['y'])
+
     def _clan_step(self, U, C) -> float:
         """Clan friendly-battle loop: home -> Clan -> Friendly Battle -> Challenge."""
         els = U.elements(self.serial)
         w, h = U.screen_size(self.serial)
         # 1) incoming challenge: accept it
-        accept = self._clan_buttons(els, 'accept')
+        accept = [e for e in self._clan_buttons(els, 'accept') if self._clan_fresh(e)]
         if accept:
             self.state = 'clan: accepting a challenge'
-            self._tap(U, 'Accept', accept[0]['x'], accept[0]['y'])
+            self._clan_tap(U, 'Accept', accept[0])
             return 1.5
         # 2) friendly-battle lobby: Challenge buttons
-        chal = self._clan_buttons(els, 'challenge')
+        chal = [e for e in self._clan_buttons(els, 'challenge') if self._clan_fresh(e)]
         exact = [e for e in chal if e.get('text', '').strip().lower() == 'challenge']
         if exact:
             chal = exact
         if chal:
             # mirror toggle: tap once per lobby visit if present
-            mirror = [e for e in els if self._has(e, 'mirror') and (self._in_button(e) or not (e.get('text') or '').strip())]
+            mirror = [e for e in els if self._has(e, 'mirror') and (self._in_button(e) or not (e.get('text') or '').strip()) and self._clan_fresh(e)]
             if mirror and not getattr(self, '_mirror_done', False):
                 self._mirror_done = True
                 self.state = 'clan: mirror on, then challenge'
-                self._tap(U, 'Mirror', mirror[0]['x'], mirror[0]['y'])
+                self._clan_tap(U, 'Mirror', mirror[0])
                 return 1.2
             self.state = 'clan: sending a friendly challenge'
-            self._tap(U, 'Challenge', chal[0]['x'], chal[0]['y'])
+            self._clan_tap(U, 'Challenge', chal[0])
             self.battle_try = {'at': time.time(), 'x': chal[0]['x'], 'y': chal[0]['y']}
             return 2.0
+        # 2b) mode-select screens: pick the mode / confirm to reach the lobby
+        proceed = []
+        for word in ('1v1', '2v2', '3v2', 'confirm', 'select', 'next'):
+            proceed += [e for e in self._clan_buttons(els, word) if self._clan_fresh(e)]
+        if proceed:
+            pick = proceed[0]
+            self.state = f"clan: choosing {pick.get('text') or pick.get('name')}"
+            self._clan_tap(U, 'mode', pick)
+            return 1.5
         # 3) friendly battle entry (clan page) — buttons only, not the title
-        fb = [e for e in els if self._in_button(e) and self._has(e, 'friendly')]
+        fb = [e for e in els if self._in_button(e) and self._has(e, 'friendly') and self._clan_fresh(e)]
         if fb:
             self.state = 'clan: opening Friendly Battles'
-            self._tap(U, 'Friendly Battle', fb[0]['x'], fb[0]['y'])
+            self._clan_tap(U, 'Friendly Battle', fb[0])
             return 1.5
         # 4) clan tab from home (bottom nav) — prefer labelled, else bottom-right icon
-        clan = [e for e in els if self._has(e, 'clan') and e['y'] > 0.8 * h]
+        clan = [e for e in els if self._has(e, 'clan') and e['y'] > 0.8 * h and self._clan_fresh(e)]
         if not clan:
-            clan = [e for e in els if self._has(e, 'clan')]
+            clan = [e for e in els if self._has(e, 'clan') and self._clan_fresh(e)]
         if clan:
             self._mirror_done = False
             pick = min(clan, key=lambda e: abs(e['x'] - 0.85 * w) + abs(e['y'] - 0.93 * h))
             self.state = 'clan: opening the Clan tab'
-            self._tap(U, 'Clan', pick['x'], pick['y'])
+            self._clan_tap(U, 'Clan', pick)
             return 1.5
-        # 5) lost: dump once, then go back toward home
+        # 5) lost/stuck: dump elements, then go back toward home
         self._mirror_done = False
         now = time.time()
-        if now - getattr(self, '_clan_lost_since', 0.0) > 45:
+        if now - getattr(self, '_clan_lost_since', 0.0) > 30:
             self._clan_lost_since = now
             self._tell('clan mode: no Clan/Friendly/Challenge element found',
                        f'screen {U.screen_size(self.serial)}; buttons: {self._buttons(els)}')
