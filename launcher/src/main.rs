@@ -152,6 +152,29 @@ fn ensure_runtime(root: &Path) -> bool {
     py.is_file()
 }
 
+fn ensure_local_model(root: &Path) -> bool {
+    // the ~740 MB torch runtime + free model weights, shipped as a release asset
+    let lm = root.join("local-model");
+    let marker = lm.join("model").join("517176ed7949297c798b8bb8.bin");
+    if marker.is_file() {
+        return true;
+    }
+    let cache = payload_dir().join("cache");
+    let zip = cache.join("local-model-win.zip");
+    if !ensure_file("", "local-model-win.zip", &zip) {
+        eprintln!("could not download local-model-win.zip");
+        return false;
+    }
+    // zip entries are prefixed with "local-model/" — extract at the Clash AI root
+    let root_s = root.to_string_lossy().to_string();
+    let zip_s = zip.to_string_lossy().to_string();
+    if !run_quiet(&[tar(), "-xf", &zip_s, "-C", &root_s]) {
+        eprintln!("failed to unpack local-model-win.zip");
+        return false;
+    }
+    marker.is_file()
+}
+
 fn port_open(port: u16) -> bool {
     TcpStream::connect(("127.0.0.1", port)).is_ok()
 }
@@ -178,6 +201,10 @@ fn main() {
     if !ensure_runtime(&root) {
         eprintln!("could not prepare the Python runtime");
         std::process::exit(1);
+    }
+    let _ = fs::create_dir_all(root.join("local-model"));
+    if !ensure_local_model(&root) {
+        eprintln!("warning: local model payload missing — the bot will have no model");
     }
 
     // start the fake server unless something already answers on 443

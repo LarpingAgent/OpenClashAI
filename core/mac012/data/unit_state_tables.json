@@ -1,0 +1,7074 @@
+{
+"abilityBuffs": [
+"ArcherQueenRapid",
+"BossBandit_ability_buff",
+"ShieldBoostMonk",
+"GoldenKnightCharge"
+],
+"build": "160635001",
+"characters": {
+"101874082": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MegaMinion_crazy_1",
+"spawns": null
+},
+"1035647598": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "DarkPrinceTower_SpookyChess",
+"spawns": "DarkPrince"
+},
+"1043953944": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 850,
+"name": "AngryBarbarian_EV1",
+"spawns": null
+},
+"1054689232": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "Miner_crazy_2",
+"spawns": null
+},
+"1071466851": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "Miner_crazy_3",
+"spawns": null
+},
+"1105022089": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "Miner_crazy_1",
+"spawns": null
+},
+"1117840696": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Ghost_EV1_Clone",
+"spawns": null
+},
+"1148277964": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Xbow_crazy_3",
+"spawns": null
+},
+"115637647": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [
+"Golemite"
+],
+"loadTimeMs": 1500,
+"name": "Golem_bush",
+"spawns": null
+},
+"1164891895": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Musketeer_hero_DummyBuilding",
+"spawns": null
+},
+"1165055583": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Xbow_crazy_2",
+"spawns": null
+},
+"1181833202": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Xbow_crazy_1",
+"spawns": null
+},
+"119617828": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Graveyard_rework_Skeleton",
+"spawns": null
+},
+"1215270468": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Goblin_dummy",
+"spawns": null
+},
+"1222493517": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 600,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "BerserkerHero",
+"spawns": null
+},
+"1229946006": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [
+"PhoenixFireball"
+],
+"loadTimeMs": 400,
+"name": "Phoenix_crazy_1_second",
+"spawns": null
+},
+"1238836184": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"ElixirGolem2"
+],
+"loadTimeMs": 300,
+"name": "ElixirGolem1_crazy_3",
+"spawns": null
+},
+"1246719008": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ElixirCollector_crazy_1",
+"spawns": null
+},
+"1247410104": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "AxeMan_crazy_3",
+"spawns": null
+},
+"1255613803": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"ElixirGolem2_crazy_2"
+],
+"loadTimeMs": 300,
+"name": "ElixirGolem1_crazy_2",
+"spawns": null
+},
+"1264187723": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "AxeMan_crazy_2",
+"spawns": null
+},
+"1268642184": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Witch_crazy_2",
+"spawns": "SkeletonWarrior"
+},
+"1272391422": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"ElixirGolem2"
+],
+"loadTimeMs": 300,
+"name": "ElixirGolem1_crazy_1",
+"spawns": null
+},
+"1276209227": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "MovingCannon_crazy_2_slower",
+"spawns": null
+},
+"1280274246": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ElixirCollector_crazy_3",
+"spawns": null
+},
+"1280965342": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "AxeMan_crazy_1",
+"spawns": null
+},
+"1285419803": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Witch_crazy_3",
+"spawns": "Skeleton"
+},
+"1297051865": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [
+"ElixirCollector_crazy_2_death_bomb"
+],
+"loadTimeMs": 0,
+"name": "ElixirCollector_crazy_2",
+"spawns": null
+},
+"1301624497": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Ghost_EV1_Summon_Right",
+"spawns": null
+},
+"130283371": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "MusketeerHero",
+"spawns": null
+},
+"1318975041": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Witch_crazy_1",
+"spawns": null
+},
+"1327027541": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "TowerKnifeThrower",
+"spawns": null
+},
+"1343436185": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "BushStatic_Randomiser",
+"spawns": null
+},
+"1345536783": {
+"hitSpeedMs": 4700,
+"leavesOnDeath": [],
+"loadTimeMs": 3700,
+"name": "Mortar_crazy_1",
+"spawns": null
+},
+"1355244836": {
+"hitSpeedMs": 4000,
+"leavesOnDeath": [
+"SpearGoblin"
+],
+"loadTimeMs": 3000,
+"name": "SpearGoblinGiant_Sparkies",
+"spawns": null
+},
+"1362314402": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2000,
+"name": "Mortar_crazy_2",
+"spawns": null
+},
+"1364563576": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1300,
+"name": "Pekka_crazy_mini",
+"spawns": null
+},
+"1369946620": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "goblinstein",
+"spawns": null
+},
+"1371890740": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [
+"RoyalHogs_crazy_3_death_projectile"
+],
+"loadTimeMs": 800,
+"name": "RoyalHogs_crazy_3",
+"spawns": null
+},
+"1379092021": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "Mortar_crazy_3",
+"spawns": null
+},
+"1388668359": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [
+"MountedArcher"
+],
+"loadTimeMs": 800,
+"name": "RoyalHogs_crazy_2",
+"spawns": "MountedArcher"
+},
+"139000000": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Knight_EV1",
+"spawns": null
+},
+"139000001": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Archer_EV1",
+"spawns": null
+},
+"139000003": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Giant_EV1",
+"spawns": null
+},
+"139000004": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1300,
+"name": "Pekka_EV1",
+"spawns": null
+},
+"139000007": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Witch_EV1",
+"spawns": "Witch_EV1_Healing_Skeleton"
+},
+"139000008": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Barbarian_EV1",
+"spawns": null
+},
+"139000010": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Skeleton_EV1",
+"spawns": null
+},
+"139000011": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1400,
+"name": "Valkyrie_EV1",
+"spawns": null
+},
+"139000013": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "Bomber_EV1",
+"spawns": null
+},
+"139000014": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "Musketeer_EV1",
+"spawns": null
+},
+"139000015": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "BabyDragon_EV1",
+"spawns": null
+},
+"139000017": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Wizard_EV1",
+"spawns": null
+},
+"139000022": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "MinionHorde_EV1",
+"spawns": null
+},
+"139000024": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "RoyalGiant_EV1",
+"spawns": null
+},
+"139000026": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2700,
+"name": "Princess_EV1",
+"spawns": null
+},
+"139000030": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "IceSpirits_EV1",
+"spawns": null
+},
+"139000035": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "RageBarbarian_EV1",
+"spawns": null
+},
+"139000036": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [
+"Barbarian_EV1"
+],
+"loadTimeMs": 350,
+"name": "BattleRam_EV1",
+"spawns": null
+},
+"139000037": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "InfernoDragon_EV1",
+"spawns": null
+},
+"139000040": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 450,
+"name": "BlowdartGoblin_EV1",
+"spawns": null
+},
+"139000044": {
+"hitSpeedMs": 2200,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "Hunter_EV1",
+"spawns": null
+},
+"139000045": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "AxeMan_EV1",
+"spawns": null
+},
+"139000047": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "Recruit_EV1",
+"spawns": null
+},
+"139000049": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Bat_EV1",
+"spawns": null
+},
+"139000050": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Ghost_EV1",
+"spawns": null
+},
+"139000055": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "MegaKnight_EV1",
+"spawns": null
+},
+"139000056": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 200,
+"name": "SkeletonBalloon_EV1",
+"spawns": null
+},
+"139000058": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Wallbreaker_EV1",
+"spawns": null
+},
+"139000060": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinGiant_EV1",
+"spawns": "SpearGoblinGiant_EV1"
+},
+"139000064": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2350,
+"name": "Firecracker_EV1",
+"spawns": null
+},
+"139000075": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "ElectroGiant_EV1",
+"spawns": null
+},
+"140000000": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "Cannon_EV1",
+"spawns": null
+},
+"140000002": {
+"hitSpeedMs": 4700,
+"leavesOnDeath": [],
+"loadTimeMs": 3700,
+"name": "Mortar_EV1",
+"spawns": null
+},
+"140000006": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Tesla_EV1",
+"spawns": null
+},
+"140000012": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"Goblin"
+],
+"loadTimeMs": 200,
+"name": "GoblinDrill_EV1",
+"spawns": "Goblin"
+},
+"1405445978": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [
+"RoyalHogs_crazy_1_DeathSpawn"
+],
+"loadTimeMs": 1000,
+"name": "RoyalHogs_crazy_1",
+"spawns": null
+},
+"1408924676": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "FireSpirits_crazy_1",
+"spawns": null
+},
+"1432986704": {
+"hitSpeedMs": 200,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "InfernoDragon_crazy_3",
+"spawns": null
+},
+"144161873": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Assassin_crazy_1_clone",
+"spawns": null
+},
+"1442479914": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "FireSpirits_crazy_3",
+"spawns": null
+},
+"1448471932": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "AxeMan_Small",
+"spawns": null
+},
+"1449764323": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "InfernoDragon_crazy_2",
+"spawns": null
+},
+"1459257533": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "FireSpirits_crazy_2",
+"spawns": null
+},
+"1466541942": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "InfernoDragon_crazy_1",
+"spawns": null
+},
+"1471932914": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "ChefTowerKing",
+"spawns": null
+},
+"1485117103": {
+"hitSpeedMs": 2200,
+"leavesOnDeath": [],
+"loadTimeMs": 1400,
+"name": "Cannoneer",
+"spawns": null
+},
+"1511143893": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "SkeletonBalloon_chaos_3_fly",
+"spawns": null
+},
+"1520334500": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "SuspiciousBush_Crazy3",
+"spawns": null
+},
+"1537112119": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "SuspiciousBush_Crazy2",
+"spawns": null
+},
+"1545925260": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "TombstoneHeroSkeleton",
+"spawns": null
+},
+"1553889738": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "SuspiciousBush_Crazy1",
+"spawns": null
+},
+"156242418": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "GoblinQueenTowerTopCharacter",
+"spawns": null
+},
+"1563116754": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoldenKnight_hut",
+"spawns": null
+},
+"1563308495": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1400,
+"name": "Valkyrie_crazy_1",
+"spawns": null
+},
+"1580086114": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1400,
+"name": "Valkyrie_crazy_2",
+"spawns": null
+},
+"1596863733": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1400,
+"name": "Valkyrie_crazy_3",
+"spawns": null
+},
+"1605132907": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Assassin_crazy_1",
+"spawns": null
+},
+"1613230935": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"GoblinDemolisherDeathProjectile"
+],
+"loadTimeMs": 600,
+"name": "GoblinDemolisher",
+"spawns": null
+},
+"1619157290": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [
+"GoblinDemolisherDeathProjectile"
+],
+"loadTimeMs": 1000,
+"name": "GoblinDemolisher_kamikaze_form",
+"spawns": null
+},
+"1620608363": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "DarkPrinceHero_Mount",
+"spawns": null
+},
+"1621910526": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Assassin_crazy_2",
+"spawns": null
+},
+"16231780": {
+"hitSpeedMs": 4000,
+"leavesOnDeath": [],
+"loadTimeMs": 3000,
+"name": "ZapMachine_crazy_3",
+"spawns": null
+},
+"1638688145": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Assassin_crazy_3",
+"spawns": null
+},
+"1666150943": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [
+"SpearGoblin"
+],
+"loadTimeMs": 1100,
+"name": "SpearGoblinGiant_LongRange",
+"spawns": null
+},
+"1697746516": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "BalloonHero_Bomb",
+"spawns": null
+},
+"1717212458": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [
+"SpearGoblin"
+],
+"loadTimeMs": 1100,
+"name": "SpearGoblinGiant_EV1",
+"spawns": null
+},
+"171722152": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "AngryBarbarians_crazy_1_barb",
+"spawns": null
+},
+"1717801820": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinGiant_crazy_3",
+"spawns": "SpearGoblinGiant_LongRange"
+},
+"1734579439": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinGiant_crazy_2",
+"spawns": "SpearGoblinGiant"
+},
+"1735597064": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrincessTower_SpookyChess",
+"spawns": null
+},
+"1737424652": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Wizard_crazy_2",
+"spawns": null
+},
+"1741956296": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "IceWizardHero",
+"spawns": "IceWizardHeroFloatingCube"
+},
+"1746061017": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ElixirCollector_crazy_2_death_bomb",
+"spawns": null
+},
+"1751357058": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinGiant_crazy_1",
+"spawns": "SpearGoblinGiant_Sparkies"
+},
+"1754202271": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Wizard_crazy_3",
+"spawns": null
+},
+"1756035616": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinCurseGoblin",
+"spawns": null
+},
+"1768321844": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"GoblinBrawler"
+],
+"loadTimeMs": 0,
+"name": "GoblinCage_crazy_2",
+"spawns": null
+},
+"1785099463": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"GoblinCage_crazy_3_Brawler"
+],
+"loadTimeMs": 0,
+"name": "GoblinCage_crazy_3",
+"spawns": null
+},
+"1787757509": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Wizard_crazy_1",
+"spawns": null
+},
+"1788377982": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "RoyalHog_EV1",
+"spawns": null
+},
+"1800168198": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Tesla_crazy_1_Goblinstein",
+"spawns": null
+},
+"1818654701": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"GiantGoblinBrawler"
+],
+"loadTimeMs": 0,
+"name": "GoblinCage_crazy_1",
+"spawns": null
+},
+"1853727159": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "RageBottle_crazy_1",
+"spawns": null
+},
+"1870504778": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "RageBottle_crazy_2",
+"spawns": null
+},
+"1887282397": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "RageBottle_crazy_3",
+"spawns": null
+},
+"1892649387": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "BarrelGoblin",
+"spawns": null
+},
+"1920634908": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 650,
+"name": "Musketeer_crazy_1_b",
+"spawns": null
+},
+"1920767424": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "SpellCauldron_effect",
+"spawns": null
+},
+"193355483": {
+"hitSpeedMs": 600,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Berserker_crazy_1",
+"spawns": null
+},
+"1934379216": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower_SpawnMelee",
+"spawns": null
+},
+"193516221": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "Heal_crazy_1_spawned",
+"spawns": null
+},
+"1949692961": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "BarbLogBarbarianHero",
+"spawns": null
+},
+"1959820449": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"SpearGoblin"
+],
+"loadTimeMs": 0,
+"name": "GoblinHut_Rework",
+"spawns": null
+},
+"1970967765": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Musketeer_crazy_1_a",
+"spawns": null
+},
+"2006608168": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "ThreeMusketeer_Rework_Character_1",
+"spawns": null
+},
+"2014338823": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "ElectroWizardHero",
+"spawns": null
+},
+"2021803420": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "SkeletonArmy_EV1_General_Base",
+"spawns": null
+},
+"203768368": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "RoyalGiant_crazy_3",
+"spawns": null
+},
+"2040163406": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "ThreeMusketeer_Rework_Character_3",
+"spawns": null
+},
+"2056941025": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 650,
+"name": "ThreeMusketeer_Rework_Character_2",
+"spawns": null
+},
+"2057776225": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1400,
+"name": "ValkyrieHero",
+"spawns": null
+},
+"2081450798": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "DummyKingTowerAnarchy",
+"spawns": null
+},
+"2084781588": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "Heal_crazy_1",
+"spawns": null
+},
+"2088200355": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Furnace_rework_crazy_1",
+"spawns": null
+},
+"210133102": {
+"hitSpeedMs": 600,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Berserker_crazy_2",
+"spawns": null
+},
+"2104309777": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "BushGoblin",
+"spawns": null
+},
+"2104342860": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [
+"Bat_EV1"
+],
+"loadTimeMs": 550,
+"name": "DarkWitch_crazy_2",
+"spawns": "Bat_EV1"
+},
+"2104977974": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Furnace_rework_crazy_2",
+"spawns": null
+},
+"2118133646": {
+"hitSpeedMs": 350,
+"leavesOnDeath": [],
+"loadTimeMs": 350,
+"name": "RamRider_crazy",
+"spawns": null
+},
+"2118336826": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "Heal_crazy_3",
+"spawns": null
+},
+"2121120479": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [
+"Bat"
+],
+"loadTimeMs": 550,
+"name": "DarkWitch_crazy_3",
+"spawns": "Bat"
+},
+"2121755593": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Furnace_rework_crazy_3",
+"spawns": null
+},
+"2124818796": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MegaMinionHero",
+"spawns": null
+},
+"2135114445": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "Heal_crazy_2",
+"spawns": null
+},
+"2138910968": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "WitchMother_crazy_3",
+"spawns": null
+},
+"2145947791": {
+"abilityMaxCharges": 2,
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "BossBandit",
+"spawns": null
+},
+"2154675717": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [
+"Bat"
+],
+"loadTimeMs": 550,
+"name": "DarkWitch_crazy_1",
+"spawns": "Bat"
+},
+"2155688587": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "WitchMother_crazy_2",
+"spawns": null
+},
+"2162857794": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "RageBarbarianEvoGhost",
+"spawns": null
+},
+"2164620342": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "PhoenixEgg_crazy",
+"spawns": "Phoenix_crazy"
+},
+"2169781908": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"SpearGoblin"
+],
+"loadTimeMs": 0,
+"name": "GoblinHut_crazy_3",
+"spawns": null
+},
+"2172466206": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "WitchMother_crazy_1",
+"spawns": null
+},
+"2174680340": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "GoblinQueenSecondaryTower",
+"spawns": null
+},
+"2186559527": {
+"hitSpeedMs": 700,
+"leavesOnDeath": [
+"SpearGoblin",
+"GoblinProjectile"
+],
+"loadTimeMs": 350,
+"name": "GoblinHut_crazy_2",
+"spawns": null
+},
+"2203337146": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"GoblinDemolisher"
+],
+"loadTimeMs": 0,
+"name": "GoblinHut_crazy_1",
+"spawns": null
+},
+"220545987": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "RoyalGiant_crazy_2",
+"spawns": null
+},
+"220810267": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Witch_EV1_Healing_Skeleton",
+"spawns": null
+},
+"22090231": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MiniPekka_crazy_1",
+"spawns": null
+},
+"2218060068": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Ronin_crazy_3",
+"spawns": null
+},
+"2234837687": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Ronin_crazy_2",
+"spawns": null
+},
+"2251337551": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "GoblinBrawlerDouble",
+"spawns": null
+},
+"2251615306": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Ronin_crazy_1",
+"spawns": null
+},
+"2253567761": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinDrill_crazy_1_Dig",
+"spawns": null
+},
+"226910721": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Berserker_crazy_3",
+"spawns": null
+},
+"2295093339": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Wallbreakers_crazy_1",
+"spawns": null
+},
+"2311870958": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Wallbreakers_crazy_2",
+"spawns": null
+},
+"2317816856": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower_SpookyChess",
+"spawns": null
+},
+"2327988466": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "GoblinRocketSilo",
+"spawns": null
+},
+"2328648577": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Wallbreakers_crazy_3",
+"spawns": null
+},
+"2330505380": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2700,
+"name": "Princess_crazy_2",
+"spawns": null
+},
+"2338612975": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Knight_crazy_1",
+"spawns": null
+},
+"2343003520": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 450,
+"name": "BlowdartGoblin_crazy_1",
+"spawns": null
+},
+"2347282999": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Princess_crazy_3",
+"spawns": null
+},
+"2349794045": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "LittlePrince",
+"spawns": null
+},
+"2355390594": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Knight_crazy_2",
+"spawns": null
+},
+"2372168213": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Knight_crazy_3",
+"spawns": null
+},
+"237323606": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "RoyalGiant_crazy_1",
+"spawns": null
+},
+"2376558758": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 450,
+"name": "BlowdartGoblin_crazy_3",
+"spawns": null
+},
+"2393336377": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 450,
+"name": "BlowdartGoblin_crazy_2",
+"spawns": null
+},
+"2413300771": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Prince_crazy_1",
+"spawns": null
+},
+"241444134": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Cannon_crazy_1_spawn_mini_broken_cannon_cart",
+"spawns": null
+},
+"2415334952": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Assassin_crazy_1_clone_2",
+"spawns": null
+},
+"2419266921": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "DummyKingTower3",
+"spawns": null
+},
+"2430078390": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Prince_crazy_2",
+"spawns": null
+},
+"2446856009": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Prince_crazy_3",
+"spawns": null
+},
+"244925144": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [
+"AngryBarbarians_crazy_1_normal_ebarb"
+],
+"loadTimeMs": 900,
+"name": "AngryBarbarians_crazy_1",
+"spawns": null
+},
+"2470265479": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrincessTower_IgnoreBarrel",
+"spawns": null
+},
+"2478819948": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [
+"SpellCauldron_effect"
+],
+"loadTimeMs": 0,
+"name": "SpellCauldron",
+"spawns": null
+},
+"2495980966": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"ElixirGolem4_crazy_2"
+],
+"loadTimeMs": 300,
+"name": "ElixirGolem2_crazy_2",
+"spawns": null
+},
+"251659271": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Giant_crazy_1",
+"spawns": null
+},
+"2518133730": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "BushSpawner",
+"spawns": null
+},
+"2533598714": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "SkeletonArmy_crazy_3",
+"spawns": null
+},
+"2545895475": {
+"hitSpeedMs": 500,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "DaggerDuchess",
+"spawns": null
+},
+"2548884181": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "AngryBarbarian_EV1_2",
+"spawns": null
+},
+"2573438603": {
+"hitSpeedMs": 9999999,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "TombstoneHero_visual_dummy",
+"spawns": null
+},
+"2602427661": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "RoyalHog_EV1_Grounded",
+"spawns": null
+},
+"2606106429": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "BattleGround_Spawnblocker",
+"spawns": null
+},
+"2621712316": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "EliteArcherHero",
+"spawns": null
+},
+"2631554222": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "RoyalDelivery_Dummy_crazy_1",
+"spawns": null
+},
+"2651514700": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Chef",
+"spawns": null
+},
+"2652239571": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ElixirBarrel",
+"spawns": null
+},
+"2684001628": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "SkeletonContainerNew",
+"spawns": null
+},
+"268436890": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Giant_crazy_2",
+"spawns": null
+},
+"2686709062": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "RoyalHogs_crazy_1_DeathSpawn",
+"spawns": null
+},
+"2689788172": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "Bomber_crazy_2",
+"spawns": null
+},
+"2694113564": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "SkeletonArmy_EV1_Spectral",
+"spawns": null
+},
+"2702214896": {
+"abilityMaxCharges": 0,
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "GiantBuffer_crazy_2",
+"spawns": null
+},
+"2703300184": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "IceWizard_crazy_3",
+"spawns": null
+},
+"2706565791": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "Bomber_crazy_3",
+"spawns": null
+},
+"2709822912": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 31000,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "TombstoneHero_Monster_Passive",
+"spawns": null
+},
+"2710032823": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower_AllRandom",
+"spawns": null
+},
+"2714703542": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"GoblinCage_EV1_GoblinBrawler"
+],
+"loadTimeMs": 0,
+"name": "GoblinCage_EV1_TEMPNAME",
+"spawns": null
+},
+"2718992515": {
+"abilityMaxCharges": 0,
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "GiantBuffer_crazy_3",
+"spawns": null
+},
+"2720077803": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "IceWizard_crazy_2",
+"spawns": null
+},
+"2736855422": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "IceWizard_crazy_1",
+"spawns": null
+},
+"2740121029": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "Bomber_crazy_1",
+"spawns": null
+},
+"2741075011": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "WizardHero",
+"spawns": null
+},
+"2752547753": {
+"abilityMaxCharges": 0,
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "GiantBuffer_crazy_1",
+"spawns": null
+},
+"2776076653": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "AxeManTower_SpookyChess",
+"spawns": null
+},
+"278480382": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 850,
+"name": "AngryBarbarians_crazy_3",
+"spawns": null
+},
+"2815542799": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "GoblinCage_EV1_GoblinBrawler",
+"spawns": null
+},
+"2824971350": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "FireSpirits_LongRange_crazy_3",
+"spawns": null
+},
+"2837015116": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "Goblins_crazy_3",
+"spawns": null
+},
+"2837289048": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [
+"PhoenixFireball_chaos_2"
+],
+"loadTimeMs": 400,
+"name": "Phoenix_crazy_2",
+"spawns": null
+},
+"2841667412": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "HogRider_crazy_1",
+"spawns": null
+},
+"2846761506": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "MegaKnight_chaos_mega_punch_morph_dummy",
+"spawns": null
+},
+"285214509": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Giant_crazy_3",
+"spawns": null
+},
+"2853792735": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "Goblins_crazy_2",
+"spawns": null
+},
+"2854066667": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [
+"PhoenixFireball_chaos_3"
+],
+"loadTimeMs": 400,
+"name": "Phoenix_crazy_3",
+"spawns": null
+},
+"286069028": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "TrickOrTreat_Elixir",
+"spawns": null
+},
+"2866785588": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Cannon_crazy_1_spawn_mini_cannon_cart",
+"spawns": null
+},
+"2867658580": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "MegaKnight_chaos_mega_punch",
+"spawns": null
+},
+"2870570354": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "Goblins_crazy_1",
+"spawns": null
+},
+"2875222650": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "HogRider_crazy_3",
+"spawns": null
+},
+"2881187351": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2350,
+"name": "Firecracker_crazy_1",
+"spawns": null
+},
+"2883371829": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "DarkPrince_Small",
+"spawns": null
+},
+"2887621905": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [
+"Phoenix_crazy_1_projectile_1"
+],
+"loadTimeMs": 400,
+"name": "Phoenix_crazy_1",
+"spawns": null
+},
+"2892000269": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "HogRider_crazy_2",
+"spawns": null
+},
+"2897964970": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2350,
+"name": "Firecracker_crazy_2",
+"spawns": null
+},
+"2909639719": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "BarbLogProjectile_crazy1",
+"spawns": null
+},
+"2914742589": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2350,
+"name": "Firecracker_crazy_3",
+"spawns": null
+},
+"2925297580": {
+"hitSpeedMs": 8000,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Earthquake_crazy2_building",
+"spawns": null
+},
+"2925308572": {
+"hitSpeedMs": 2700,
+"leavesOnDeath": [],
+"loadTimeMs": 2400,
+"name": "Princess_chaos_1",
+"spawns": null
+},
+"2949639016": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "IceSpirits_crazy_2",
+"spawns": null
+},
+"295258001": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "AngryBarbarians_crazy_2",
+"spawns": null
+},
+"2964005533": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "Earthquake_crazy1_miner_dummy",
+"spawns": null
+},
+"2966416635": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "IceSpirits_crazy_3",
+"spawns": null
+},
+"2978942632": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Witch_EV1_Skeleton_Interval",
+"spawns": null
+},
+"2979504115": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 2500,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "IceGolemiteHero",
+"spawns": null
+},
+"2999971873": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "IceSpirits_crazy_1",
+"spawns": null
+},
+"302764578": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Wallbreaker_mini",
+"spawns": null
+},
+"3028789620": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "SkeletonArmy_EV1_General",
+"spawns": null
+},
+"3031432492": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Goblin_Crazy_2",
+"spawns": null
+},
+"3031483643": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "ElectroGiant_crazy_1",
+"spawns": null
+},
+"3048261262": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "ElectroGiant_crazy_2",
+"spawns": null
+},
+"3052319037": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "VinesBottle",
+"spawns": null
+},
+"3058671343": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [
+"BombTowerBomb"
+],
+"loadTimeMs": 1300,
+"name": "BombTower_crazy_1",
+"spawns": null
+},
+"3065038881": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "ElectroGiant_crazy_3",
+"spawns": null
+},
+"3075448962": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [
+"BombTowerBomb"
+],
+"loadTimeMs": 1300,
+"name": "BombTower_crazy_2",
+"spawns": null
+},
+"3077631396": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "BabyDragon_crazy_2",
+"spawns": null
+},
+"3080286133": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "GiantGoblinBrawler",
+"spawns": null
+},
+"3083512651": {
+"hitSpeedMs": 550,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "GoblinCage_crazy_3_Brawler",
+"spawns": null
+},
+"3086458362": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinDrill_EV1_Dig",
+"spawns": null
+},
+"3092226581": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [
+"BombTowerBomb"
+],
+"loadTimeMs": 1300,
+"name": "BombTower_crazy_3",
+"spawns": null
+},
+"3094409015": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "BabyDragon_crazy_3",
+"spawns": null
+},
+"3102473011": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 2000,
+"leavesOnDeath": [
+"BalloonHero_Bomb"
+],
+"loadTimeMs": 1800,
+"name": "BalloonHero",
+"spawns": null
+},
+"3113268196": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Event_HolidayFeast_Pancake_Object",
+"spawns": null
+},
+"3126564425": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MiniPekkaHero",
+"spawns": null
+},
+"3127554626": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [
+"Event_HolidayFeast_Pancake_Object"
+],
+"loadTimeMs": 0,
+"name": "Event_HolidayFeast_Pancake",
+"spawns": null
+},
+"3127964253": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [
+"BabyDragon_crazy_1_Spawn_Projectile"
+],
+"loadTimeMs": 1200,
+"name": "BabyDragon_crazy_1",
+"spawns": null
+},
+"3145778811": {
+"hitSpeedMs": 600,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Berserker_crazy_2_bearform",
+"spawns": null
+},
+"3170804852": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "BarbLogBarbarianHeroNaked",
+"spawns": null
+},
+"3174985302": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "ElixirGolem4_crazy_babyGolemite",
+"spawns": null
+},
+"3191230630": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "SuperKnight",
+"spawns": null
+},
+"3191249505": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 200,
+"name": "ChefTower",
+"spawns": null
+},
+"3222497659": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "RageBarbarianBottleEvo",
+"spawns": null
+},
+"3222957092": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "ThreeMusketeers_crazy_1_death_spawn_troop",
+"spawns": null
+},
+"3233923201": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [
+"PhoenixFireball_crazy"
+],
+"loadTimeMs": 400,
+"name": "Phoenix_crazy",
+"spawns": null
+},
+"3239423164": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "ThreeMusketeer_Rework",
+"spawns": null
+},
+"3244443975": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "SkeletonBalloon_chaos_3_ground",
+"spawns": null
+},
+"3268746011": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "MinionGiant",
+"spawns": null
+},
+"3273456583": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "BabyDragon_crazy_1_Egg",
+"spawns": null
+},
+"33009399": {
+"hitSpeedMs": 4000,
+"leavesOnDeath": [],
+"loadTimeMs": 3000,
+"name": "ZapMachine_crazy_2",
+"spawns": null
+},
+"3335888551": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [
+"GoblinDemolisherDeathProjectile_2"
+],
+"loadTimeMs": 1000,
+"name": "GoblinDemolisher_kamikaze_form_2",
+"spawns": null
+},
+"3352247527": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "EliteArcherHero_Dummy",
+"spawns": null
+},
+"3352666170": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [
+"GoblinDemolisherDeathProjectile_1"
+],
+"loadTimeMs": 1000,
+"name": "GoblinDemolisher_kamikaze_form_1",
+"spawns": "GoblinDemolisher_crazy_1_GiantSkeletonBomb"
+},
+"3356314603": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "MountedArcher",
+"spawns": null
+},
+"3368983219": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"TombstoneHeroSkeleton"
+],
+"loadTimeMs": 0,
+"name": "TombstoneHero",
+"spawns": "TombstoneHeroSkeleton"
+},
+"34000000": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Knight",
+"spawns": null
+},
+"34000001": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Archer",
+"spawns": null
+},
+"34000002": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Goblin",
+"spawns": null
+},
+"34000003": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Giant",
+"spawns": null
+},
+"34000004": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1300,
+"name": "Pekka",
+"spawns": null
+},
+"34000005": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Minion",
+"spawns": null
+},
+"34000006": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [
+"BalloonBomb"
+],
+"loadTimeMs": 1800,
+"name": "Balloon",
+"spawns": null
+},
+"34000007": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Witch",
+"spawns": "Skeleton"
+},
+"34000008": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Skeleton",
+"spawns": null
+},
+"34000009": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Barbarian",
+"spawns": null
+},
+"34000010": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [
+"Golemite"
+],
+"loadTimeMs": 1500,
+"name": "Golem",
+"spawns": null
+},
+"34000011": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "Golemite",
+"spawns": null
+},
+"34000012": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1400,
+"name": "Valkyrie",
+"spawns": null
+},
+"34000013": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "Bomber",
+"spawns": null
+},
+"34000014": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "Musketeer",
+"spawns": null
+},
+"34000015": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "BabyDragon",
+"spawns": null
+},
+"34000016": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MiniPekka",
+"spawns": null
+},
+"34000017": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Wizard",
+"spawns": null
+},
+"34000018": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Prince",
+"spawns": null
+},
+"34000019": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "SpearGoblin",
+"spawns": null
+},
+"34000020": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [
+"GiantSkeletonBomb"
+],
+"loadTimeMs": 1000,
+"name": "GiantSkeleton",
+"spawns": null
+},
+"34000021": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "HogRider",
+"spawns": null
+},
+"34000022": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "TowerPrincess",
+"spawns": null
+},
+"34000023": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "IceWizard",
+"spawns": null
+},
+"34000024": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "RoyalGiant",
+"spawns": null
+},
+"34000025": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2700,
+"name": "Princess",
+"spawns": null
+},
+"34000026": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "DarkPrince",
+"spawns": null
+},
+"34000027": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "SkeletonWarrior",
+"spawns": null
+},
+"34000028": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [
+"LavaPups"
+],
+"loadTimeMs": 500,
+"name": "LavaHound",
+"spawns": null
+},
+"34000029": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "LavaPups",
+"spawns": null
+},
+"34000030": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "RageBarbarian",
+"spawns": null
+},
+"34000031": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "IceSpirits",
+"spawns": null
+},
+"34000032": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "FireSpirits",
+"spawns": null
+},
+"34000033": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "Miner",
+"spawns": null
+},
+"34000034": {
+"hitSpeedMs": 4000,
+"leavesOnDeath": [],
+"loadTimeMs": 3000,
+"name": "ZapMachine",
+"spawns": null
+},
+"34000035": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [],
+"loadTimeMs": 2000,
+"name": "Bowler",
+"spawns": null
+},
+"34000036": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "IceGolemite",
+"spawns": null
+},
+"34000037": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MegaMinion",
+"spawns": null
+},
+"34000038": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "InfernoDragon",
+"spawns": null
+},
+"34000039": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [
+"Barbarian"
+],
+"loadTimeMs": 350,
+"name": "BattleRam",
+"spawns": null
+},
+"34000040": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 450,
+"name": "BlowdartGoblin",
+"spawns": null
+},
+"34000041": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "ElectroWizard",
+"spawns": null
+},
+"34000042": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "AngryBarbarian",
+"spawns": null
+},
+"34000043": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "AxeMan",
+"spawns": null
+},
+"34000044": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Assassin",
+"spawns": null
+},
+"34000045": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "GhostOverlay",
+"spawns": null
+},
+"34000046": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Ghost",
+"spawns": null
+},
+"34000047": {
+"hitSpeedMs": 2300,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "MiniZapMachine",
+"spawns": null
+},
+"34000048": {
+"hitSpeedMs": 2200,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "Hunter",
+"spawns": null
+},
+"34000049": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [
+"Bat"
+],
+"loadTimeMs": 550,
+"name": "DarkWitch",
+"spawns": "Bat"
+},
+"34000050": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Bat",
+"spawns": null
+},
+"34000051": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "Recruit",
+"spawns": null
+},
+"34000052": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "RascalBoy",
+"spawns": null
+},
+"34000053": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "MovingCannon",
+"spawns": null
+},
+"34000054": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "MegaKnight",
+"spawns": null
+},
+"34000055": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "RascalGirl",
+"spawns": null
+},
+"34000056": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [
+"SkeletonContainerNew"
+],
+"loadTimeMs": 200,
+"name": "SkeletonBalloon",
+"spawns": null
+},
+"34000057": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "DartBarrell",
+"spawns": null
+},
+"34000058": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "Wallbreaker",
+"spawns": null
+},
+"34000059": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "RoyalHog",
+"spawns": null
+},
+"34000060": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "GoblinBrawler",
+"spawns": null
+},
+"34000061": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinGiant",
+"spawns": "SpearGoblinGiant"
+},
+"34000062": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "EliteArcher",
+"spawns": null
+},
+"34000063": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [
+"SpearGoblin"
+],
+"loadTimeMs": 1100,
+"name": "SpearGoblinGiant",
+"spawns": null
+},
+"34000064": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "Ram",
+"spawns": "RamRider"
+},
+"34000065": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "RamRider",
+"spawns": null
+},
+"34000066": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "ThreeMusketeer",
+"spawns": null
+},
+"34000067": {
+"hitSpeedMs": 2100,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "ElectroDragon",
+"spawns": null
+},
+"34000068": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Fisherman",
+"spawns": null
+},
+"34000069": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"ElixirGolem2"
+],
+"loadTimeMs": 300,
+"name": "ElixirGolem1",
+"spawns": null
+},
+"34000070": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"ElixirGolem4"
+],
+"loadTimeMs": 300,
+"name": "ElixirGolem2",
+"spawns": null
+},
+"34000071": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "ElixirGolem4",
+"spawns": null
+},
+"34000072": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "HealSpirit",
+"spawns": null
+},
+"34000073": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "YetAnotherSkeleton",
+"spawns": null
+},
+"34000074": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2350,
+"name": "Firecracker",
+"spawns": null
+},
+"34000075": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "BattleHealer",
+"spawns": null
+},
+"34000076": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "DeliveryRecruit",
+"spawns": null
+},
+"34000077": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "MightyMiner",
+"spawns": null
+},
+"34000078": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "SuperWitch",
+"spawns": "Skeleton"
+},
+"34000079": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinDrillDig",
+"spawns": null
+},
+"34000080": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "WitchMother",
+"spawns": null
+},
+"34000081": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 950,
+"name": "VoodooHog",
+"spawns": null
+},
+"34000082": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "SkeletonDragon",
+"spawns": null
+},
+"34000083": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "ElectroGiant",
+"spawns": null
+},
+"34000084": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "ElectroSpirit",
+"spawns": null
+},
+"34000085": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [
+"SuperLavaHound2",
+"FireWallProjectile"
+],
+"loadTimeMs": 300,
+"name": "SuperLavaHound",
+"spawns": null
+},
+"34000086": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1300,
+"name": "SkeletonKing",
+"spawns": null
+},
+"34000087": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [
+"LavaPups"
+],
+"loadTimeMs": 300,
+"name": "SuperLavaHound2",
+"spawns": null
+},
+"34000088": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "SuperEliteArcher",
+"spawns": null
+},
+"34000089": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "SkeletonKingSkeleton",
+"spawns": null
+},
+"34000090": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "SuperHogRider",
+"spawns": "SantaPresent"
+},
+"34000091": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "SuperIceGolemite",
+"spawns": null
+},
+"34000092": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoldenKnight",
+"spawns": null
+},
+"34000093": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "ArcherQueen",
+"spawns": null
+},
+"34000094": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinParty",
+"spawns": null
+},
+"34000095": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "SpearGoblinParty",
+"spawns": null
+},
+"34000096": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "GoblinBrawlerParty",
+"spawns": null
+},
+"34000097": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "GoblinDummy",
+"spawns": null
+},
+"34000098": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Monk",
+"spawns": null
+},
+"34000099": {
+"abilityMaxCharges": 0,
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "SuperHogRider_Terry",
+"spawns": null
+},
+"34000100": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "SuperArcher",
+"spawns": null
+},
+"34000105": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "SuperMiniPekka",
+"spawns": "SuperMiniPekkaPancakes"
+},
+"34000107": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [
+"PhoenixFireball"
+],
+"loadTimeMs": 400,
+"name": "Phoenix",
+"spawns": null
+},
+"34000108": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "PhoenixNoRespawn",
+"spawns": null
+},
+"34000109": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "PhoenixEgg",
+"spawns": "PhoenixNoRespawn"
+},
+"34000110": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "YetAnotherBat",
+"spawns": null
+},
+"34000111": {
+"abilityMaxCharges": 0,
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "MegaMonk",
+"spawns": null
+},
+"34000112": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "Recruit_Chess",
+"spawns": null
+},
+"34000113": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Prince_Chess",
+"spawns": null
+},
+"34000114": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "ArcherQueen_Chess",
+"spawns": null
+},
+"34000115": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "EliteArcher_Chess",
+"spawns": null
+},
+"34000116": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "Bomber_Chess",
+"spawns": null
+},
+"34000117": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "PrinceBuff",
+"spawns": null
+},
+"34000118": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 950,
+"name": "Event_VoodooHog",
+"spawns": null
+},
+"3427624018": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 600,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "BerserkerHero_BearForm",
+"spawns": null
+},
+"3434485527": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "GoblinHero_Flag_Building",
+"spawns": null
+},
+"3444247204": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Ronin",
+"spawns": null
+},
+"3468458342": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 3000,
+"name": "ZapMachine_crazy_2_fast",
+"spawns": null
+},
+"3493463885": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Furnace_EV1",
+"spawns": null
+},
+"35000000": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower",
+"spawns": null
+},
+"35000001": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrincessTower",
+"spawns": null
+},
+"35000002": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "Cannon",
+"spawns": null
+},
+"35000003": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"SpearGoblin"
+],
+"loadTimeMs": 0,
+"name": "GoblinHut",
+"spawns": "SpearGoblin"
+},
+"35000004": {
+"hitSpeedMs": 4700,
+"leavesOnDeath": [],
+"loadTimeMs": 3700,
+"name": "Mortar",
+"spawns": null
+},
+"35000005": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "InfernoTower",
+"spawns": null
+},
+"35000006": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [
+"BombTowerBomb"
+],
+"loadTimeMs": 1300,
+"name": "BombTower",
+"spawns": null
+},
+"35000007": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"Barbarian"
+],
+"loadTimeMs": 0,
+"name": "BarbarianHut",
+"spawns": "Barbarian"
+},
+"35000008": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Tesla",
+"spawns": null
+},
+"35000009": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ElixirCollector",
+"spawns": null
+},
+"35000010": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Xbow",
+"spawns": null
+},
+"35000011": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"Skeleton"
+],
+"loadTimeMs": 0,
+"name": "Tombstone",
+"spawns": "Skeleton"
+},
+"35000012": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "GiantSkeletonBomb",
+"spawns": null
+},
+"35000013": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "BalloonBomb",
+"spawns": null
+},
+"35000014": {
+"hitSpeedMs": 6000,
+"leavesOnDeath": [
+"FireSpirits"
+],
+"loadTimeMs": 0,
+"name": "FirespiritHut",
+"spawns": "FireSpirits"
+},
+"35000015": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "RageBarbarianBottle",
+"spawns": null
+},
+"35000016": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "KingTowerMiddle",
+"spawns": null
+},
+"35000017": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "MagicBomb",
+"spawns": null
+},
+"35000018": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "MightyMinerBomb",
+"spawns": null
+},
+"35000019": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "SkeletonContainer",
+"spawns": null
+},
+"35000020": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "DummyKingTower",
+"spawns": null
+},
+"35000021": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "DummyKingTower2",
+"spawns": null
+},
+"35000022": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrincessTowerSwapping",
+"spawns": null
+},
+"35000023": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "CaptureTower",
+"spawns": null
+},
+"35000024": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "CaptureTowerTop",
+"spawns": null
+},
+"35000025": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"GoblinBrawler"
+],
+"loadTimeMs": 0,
+"name": "GoblinCage",
+"spawns": null
+},
+"35000026": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ObstacleBush",
+"spawns": null
+},
+"35000027": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "HealBottle",
+"spawns": null
+},
+"35000028": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower3",
+"spawns": null
+},
+"35000029": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "HeistStorage",
+"spawns": null
+},
+"35000030": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "HeistStorage3",
+"spawns": null
+},
+"35000031": {
+"hitSpeedMs": 700,
+"leavesOnDeath": [
+"SpearGoblin",
+"GoblinProjectile"
+],
+"loadTimeMs": 350,
+"name": "GoblinPartyHut",
+"spawns": null
+},
+"35000032": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "SuperMiniPekkaPancakes",
+"spawns": null
+},
+"35000033": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2000,
+"name": "BarbarianLauncher",
+"spawns": null
+},
+"35000034": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower_Battleground",
+"spawns": null
+},
+"35000035": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrincessTower_Battleground",
+"spawns": null
+},
+"35000036": {
+"hitSpeedMs": 4000,
+"leavesOnDeath": [],
+"loadTimeMs": 2000,
+"name": "Neutral_RageBarbarians",
+"spawns": null
+},
+"35000037": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "CloneBottle",
+"spawns": null
+},
+"35000038": {
+"hitSpeedMs": 5000,
+"leavesOnDeath": [],
+"loadTimeMs": 4000,
+"name": "GoblinCannon",
+"spawns": null
+},
+"35000039": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "BombTowerBomb",
+"spawns": null
+},
+"35000041": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "DarkElixirCollector",
+"spawns": null
+},
+"35000042": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ElixirCollectorNeutral",
+"spawns": null
+},
+"35000043": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [
+"BabyDragon"
+],
+"loadTimeMs": 0,
+"name": "DragonEgg",
+"spawns": null
+},
+"35000044": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Fisherbarrel",
+"spawns": null
+},
+"35000045": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [
+"Fisherman"
+],
+"loadTimeMs": 0,
+"name": "FishBoat",
+"spawns": null
+},
+"35000046": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "CommonBomb",
+"spawns": null
+},
+"35000047": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ThrownBomb",
+"spawns": null
+},
+"35000048": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [
+"Recruit"
+],
+"loadTimeMs": 0,
+"name": "RoyalDelivery",
+"spawns": null
+},
+"35000049": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTowerClanBoatAttacker",
+"spawns": null
+},
+"35000050": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "KingTowerClanBoatDefender",
+"spawns": null
+},
+"35000051": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrincessTowerClanBoatDefender",
+"spawns": null
+},
+"35000052": {
+"hitSpeedMs": 250,
+"leavesOnDeath": [
+"ClanWarsTowerBomb"
+],
+"loadTimeMs": 0,
+"name": "ClanWarsTowerXbow",
+"spawns": null
+},
+"35000053": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ClanWarsTowerXbowDestroyedSpawn",
+"spawns": null
+},
+"35000054": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ClanWarsTowerXbowDestroyedAtStart",
+"spawns": null
+},
+"35000055": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "ClanWarsTowerBomb",
+"spawns": null
+},
+"35000056": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [
+"Mortar_Owned"
+],
+"loadTimeMs": 0,
+"name": "Mortar_Unowned",
+"spawns": null
+},
+"35000057": {
+"hitSpeedMs": 5000,
+"leavesOnDeath": [],
+"loadTimeMs": 4000,
+"name": "Mortar_Owned",
+"spawns": null
+},
+"35000058": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"Goblin"
+],
+"loadTimeMs": 200,
+"name": "GoblinDrill",
+"spawns": "Goblin"
+},
+"35000061": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "InvisibilityBottle",
+"spawns": null
+},
+"35000062": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "BrokenCannon",
+"spawns": null
+},
+"35000063": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "SantaPresent",
+"spawns": null
+},
+"35000064": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "RageBottle",
+"spawns": null
+},
+"35000065": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [
+"ZapMachine"
+],
+"loadTimeMs": 300,
+"name": "CapturableSparky",
+"spawns": null
+},
+"35000066": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [
+"ArcherQueen"
+],
+"loadTimeMs": 300,
+"name": "CapturableArcherQueen",
+"spawns": null
+},
+"35000071": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "DarkElixir_Bottle",
+"spawns": null
+},
+"35000072": {
+"hitSpeedMs": 100,
+"leavesOnDeath": [
+"ZapMachine_Owned"
+],
+"loadTimeMs": 100,
+"name": "ZapMachine_Unowned",
+"spawns": null
+},
+"35000073": {
+"hitSpeedMs": 4000,
+"leavesOnDeath": [],
+"loadTimeMs": 3950,
+"name": "ZapMachine_Owned",
+"spawns": null
+},
+"35000074": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower_LowHP",
+"spawns": null
+},
+"35000075": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrincessTower_LowHP",
+"spawns": null
+},
+"35000076": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrincessTower_chess",
+"spawns": null
+},
+"35000077": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower_chess",
+"spawns": null
+},
+"35000078": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "BombTower_chess",
+"spawns": null
+},
+"35000079": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrinceTower_chess",
+"spawns": "Prince"
+},
+"35000080": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "EliteArcherTower_chess",
+"spawns": null
+},
+"35000081": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"Ghost"
+],
+"loadTimeMs": 0,
+"name": "Tombstone_Skeleton",
+"spawns": "Skeleton"
+},
+"35000082": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"SkeletonKing"
+],
+"loadTimeMs": 0,
+"name": "Tombstone_Skeleton_SK",
+"spawns": "SkeletonWarrior"
+},
+"350050608": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"Goblin"
+],
+"loadTimeMs": 200,
+"name": "GoblinDrill_crazy_1_copy2",
+"spawns": "Goblin"
+},
+"3504872988": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "BrokenCannon_crazy_3",
+"spawns": null
+},
+"3521650607": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "BrokenCannon_crazy_2",
+"spawns": null
+},
+"354153927": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "ArrowsSpell_crazy2_archer_queen",
+"spawns": null
+},
+"3548298708": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "Musketeer_crazy_2",
+"spawns": null
+},
+"3565076327": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "Musketeer_crazy_3",
+"spawns": null
+},
+"3565953160": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "Goblin_Stab",
+"spawns": null
+},
+"3587309677": {
+"hitSpeedMs": 9999999,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "TombstoneHero_broken_visual_dummy",
+"spawns": null
+},
+"3589612945": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "SuspiciousBush",
+"spawns": null
+},
+"3634165844": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Skeleton_chaos_1",
+"spawns": null
+},
+"3634347092": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "MovingCannon_crazy_2",
+"spawns": null
+},
+"3651124711": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "MovingCannon_crazy_3",
+"spawns": null
+},
+"3664930412": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "ThreeMusketeers_crazy_1_3",
+"spawns": null
+},
+"3681708031": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 650,
+"name": "ThreeMusketeers_crazy_1_2",
+"spawns": null
+},
+"3682963355": {
+"abilityMaxCharges": 0,
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "GiantBuffer",
+"spawns": null
+},
+"3684679949": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "MovingCannon_crazy_1",
+"spawns": null
+},
+"3690893048": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "HealSpirit_crazy_2",
+"spawns": null
+},
+"3698485650": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "ThreeMusketeers_crazy_1_1",
+"spawns": null
+},
+"3730665988": {
+"hitSpeedMs": 260,
+"leavesOnDeath": [
+"LavaPups"
+],
+"loadTimeMs": 500,
+"name": "LavaHound_crazy_3",
+"spawns": null
+},
+"3733234881": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "GoblinHero_Base",
+"spawns": null
+},
+"3738928728": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1300,
+"name": "Tesla_crazy_1_Goblinstein_doctor",
+"spawns": null
+},
+"3740022563": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "RamRider_crazy_2",
+"spawns": null
+},
+"3747443607": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [
+"LavaPups"
+],
+"loadTimeMs": 500,
+"name": "LavaHound_crazy_2",
+"spawns": null
+},
+"3756800182": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "RamRider_crazy_1",
+"spawns": null
+},
+"3764221226": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [
+"LavaPups"
+],
+"loadTimeMs": 500,
+"name": "LavaHound_crazy_1",
+"spawns": null
+},
+"3794629071": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "SkeletonContainerNew_chaos_1",
+"spawns": null
+},
+"380294095": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "DarkPrince_crazy_1",
+"spawns": null
+},
+"3811406690": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "SkeletonContainerNew_chaos_2",
+"spawns": null
+},
+"3812815857": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "SpearGoblin_Dummy",
+"spawns": null
+},
+"3813375267": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "ThreeMusketeers_crazy_2_1",
+"spawns": null
+},
+"3822523960": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "DartBarrell_crazy_2",
+"spawns": null
+},
+"3828184309": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "SkeletonContainerNew_chaos_3",
+"spawns": null
+},
+"3830152886": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 650,
+"name": "ThreeMusketeers_crazy_2_2",
+"spawns": null
+},
+"3839301579": {
+"hitSpeedMs": 550,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "DartBarrell_crazy_3",
+"spawns": null
+},
+"3846930505": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "ThreeMusketeers_crazy_2_3",
+"spawns": null
+},
+"3857463105": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "KnightHero",
+"spawns": null
+},
+"3860652037": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "IceWizardHero_IceCube",
+"spawns": null
+},
+"3865275332": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [
+"SkeletonContainerNew_chaos_1"
+],
+"loadTimeMs": 200,
+"name": "SkeletonBalloon_crazy_1",
+"spawns": null
+},
+"3867557231": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "ElectroSpirit_crazy_1",
+"spawns": null
+},
+"3872856817": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "DartBarrell_crazy_1",
+"spawns": null
+},
+"3874699279": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "Cannon_crazy_1",
+"spawns": null
+},
+"3884334850": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "ElectroSpirit_crazy_2",
+"spawns": null
+},
+"38867850": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MiniPekka_crazy_2",
+"spawns": null
+},
+"3891476898": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "Cannon_crazy_2",
+"spawns": null
+},
+"3901112469": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "ElectroSpirit_crazy_3",
+"spawns": null
+},
+"3908254517": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 100,
+"name": "Cannon_crazy_3",
+"spawns": null
+},
+"3912836134": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "SkeletonArmy_EV1_Soldier",
+"spawns": null
+},
+"3913909254": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "Rascals_chaos_giant",
+"spawns": null
+},
+"3964723959": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower_IgnoreBarrel",
+"spawns": null
+},
+"397071714": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "DarkPrince_crazy_2",
+"spawns": null
+},
+"3978156020": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "InfernoTower_crazy_3",
+"spawns": null
+},
+"3994933639": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "InfernoTower_crazy_2",
+"spawns": null
+},
+"400383465": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"Goblin"
+],
+"loadTimeMs": 200,
+"name": "GoblinDrill_crazy_1_copy1",
+"spawns": "Goblin"
+},
+"4011711258": {
+"hitSpeedMs": 400,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "InfernoTower_crazy_1",
+"spawns": null
+},
+"4038962785": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "DarkPrinceHero",
+"spawns": null
+},
+"4047250230": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1300,
+"name": "goblinstein_doctor",
+"spawns": null
+},
+"40579820": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Tesla_crazy_2",
+"spawns": null
+},
+"4095420700": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Skeletons_crazy_3",
+"spawns": null
+},
+"410228246": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "MergeMaiden_Normal",
+"spawns": null
+},
+"4106604828": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "KingTower_Gift_Delivery",
+"spawns": null
+},
+"4112198319": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Skeletons_crazy_2",
+"spawns": null
+},
+"4128975938": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 600,
+"name": "Skeletons_crazy_1",
+"spawns": null
+},
+"413849333": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "DarkPrince_crazy_3",
+"spawns": null
+},
+"4145715956": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinMachine",
+"spawns": null
+},
+"4147526903": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 950,
+"name": "VoodooHog_crazy_2",
+"spawns": null
+},
+"4162986129": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Furnace_rework",
+"spawns": null
+},
+"4175602780": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [
+"BalloonBomb"
+],
+"loadTimeMs": 1800,
+"name": "Balloon_crazy_2",
+"spawns": null
+},
+"4186099236": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 2350,
+"name": "Archer_crazy_2",
+"spawns": null
+},
+"4192380399": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [
+"BalloonBomb"
+],
+"loadTimeMs": 1800,
+"name": "Balloon_crazy_3",
+"spawns": null
+},
+"4201638672": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [
+"SkeletonContainerNew_chaos_2"
+],
+"loadTimeMs": 200,
+"name": "SkeletonBalloon_chaos_2",
+"spawns": null
+},
+"4202876855": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Archer_crazy_3",
+"spawns": null
+},
+"4212188": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "ElixirGolem4_crazy_2",
+"spawns": null
+},
+"4216398510": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "TriWizard",
+"spawns": null
+},
+"4218416291": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [
+"SkeletonContainerNew_chaos_3"
+],
+"loadTimeMs": 200,
+"name": "SkeletonBalloon_chaos_3",
+"spawns": "SkeletonBalloon_chaos_3_fly"
+},
+"4224620548": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "BarbarianHut_Tiny_MegaKnight",
+"spawns": null
+},
+"4225935637": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [
+"BalloonBomb"
+],
+"loadTimeMs": 1800,
+"name": "Balloon_crazy_1",
+"spawns": null
+},
+"4227173320": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "GoblinDemolisher_crazy_1_GiantSkeletonBomb",
+"spawns": null
+},
+"4236432093": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "Archer_crazy_1",
+"spawns": null
+},
+"4238660344": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "GoblinHut_Rework_SpearGoblin",
+"spawns": null
+},
+"4241628994": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "Phoenix_crazy_1_PhoenixEgg_1",
+"spawns": "Phoenix_crazy_1_second"
+},
+"4251971529": {
+"hitSpeedMs": 300,
+"leavesOnDeath": [
+"SkeletonContainerNew_chaos_1"
+],
+"loadTimeMs": 200,
+"name": "SkeletonBalloon_chaos_1",
+"spawns": null
+},
+"4273504452": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Ghost_EV1_Summon_Left",
+"spawns": null
+},
+"452865984": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "TowerCannoneer",
+"spawns": null
+},
+"459728457": {
+"hitSpeedMs": 500,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "MusketeerTurret",
+"spawns": null
+},
+"468634399": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Event_Blackout_Spawner",
+"spawns": null
+},
+"472233626": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "ElectroWizard_chaos_hands_of_lightning",
+"spawns": null
+},
+"476576608": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "ElectroWizard_crazy_2",
+"spawns": null
+},
+"483662624": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"BlowdartGoblin"
+],
+"loadTimeMs": 200,
+"name": "GoblinDrill_crazy_3",
+"spawns": "BlowdartGoblin"
+},
+"483711865": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1000,
+"name": "GiantHero",
+"spawns": null
+},
+"493354227": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "ElectroWizard_crazy_3",
+"spawns": null
+},
+"49787018": {
+"hitSpeedMs": 3000,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "ZapMachine_crazy_1",
+"spawns": null
+},
+"500335147": {
+"hitSpeedMs": 2100,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "electro_dragon_ev1",
+"spawns": null
+},
+"500440243": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"Goblin"
+],
+"loadTimeMs": 200,
+"name": "GoblinDrill_crazy_2",
+"spawns": "Goblin"
+},
+"503243775": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "MergeMaiden_Mounted",
+"spawns": null
+},
+"515638705": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Event_BushSpawner",
+"spawns": null
+},
+"517217862": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"Goblin"
+],
+"loadTimeMs": 200,
+"name": "GoblinDrill_crazy_1",
+"spawns": "Goblin"
+},
+"517690132": {
+"hitSpeedMs": 2100,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "ElectroDragon_crazy_2",
+"spawns": null
+},
+"521058132": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "Ghost_EV1_Summon_Base",
+"spawns": null
+},
+"522702339": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "GoblinHero",
+"spawns": null
+},
+"526909465": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "ElectroWizard_crazy_1",
+"spawns": null
+},
+"534467751": {
+"hitSpeedMs": 2100,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "ElectroDragon_crazy_3",
+"spawns": null
+},
+"535886811": {
+"hitSpeedMs": 900,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "BabyGoblin",
+"spawns": null
+},
+"538143208": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "Ram_crazy_3",
+"spawns": "RamRider"
+},
+"548976980": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"AngryBarbarian"
+],
+"loadTimeMs": 0,
+"name": "BarbarianHut_crazy_2",
+"spawns": "AngryBarbarian"
+},
+"552667400": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "Phoenix_chaos_3_egg",
+"spawns": "PhoenixNoRespawn"
+},
+"554920827": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "Ram_crazy_2",
+"spawns": "RamRider_crazy_2"
+},
+"55645469": {
+"hitSpeedMs": 1600,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MiniPekka_crazy_3",
+"spawns": null
+},
+"565754599": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"Barbarian"
+],
+"loadTimeMs": 0,
+"name": "BarbarianHut_crazy_3",
+"spawns": "Barbarian"
+},
+"568022989": {
+"hitSpeedMs": 2100,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "ElectroDragon_crazy_1",
+"spawns": null
+},
+"571698446": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "Ram_crazy_1",
+"spawns": "RamRider_crazy_1"
+},
+"57357439": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Tesla_crazy_3",
+"spawns": null
+},
+"595055167": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Graveyard_crazy_1",
+"spawns": null
+},
+"598937576": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinDrillDig_crazy_3",
+"spawns": null
+},
+"599309837": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"BarbarianHut_Tiny_MegaKnight"
+],
+"loadTimeMs": 0,
+"name": "BarbarianHut_crazy_1",
+"spawns": "BarbarianHut_Tiny_MegaKnight"
+},
+"615715195": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinDrillDig_crazy_2",
+"spawns": null
+},
+"618920923": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "SkeletonWarrior_SpookyChess",
+"spawns": null
+},
+"632492814": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinDrillDig_crazy_1",
+"spawns": null
+},
+"650841926": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Fisherman_crazy_4",
+"spawns": null
+},
+"651158840": {
+"hitSpeedMs": 550,
+"leavesOnDeath": [],
+"loadTimeMs": 150,
+"name": "Hunter_crazy_1",
+"spawns": null
+},
+"662645076": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinCurseGoblin_1",
+"spawns": null
+},
+"663768140": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"GoblinDemolisherDeathProjectile_2"
+],
+"loadTimeMs": 600,
+"name": "GoblinDemolisher_crazy_2",
+"spawns": null
+},
+"675197872": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "BattleHealer_crazy_2",
+"spawns": null
+},
+"680545759": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"GoblinDemolisherDeathProjectile"
+],
+"loadTimeMs": 600,
+"name": "GoblinDemolisher_crazy_3",
+"spawns": null
+},
+"68318844": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MegaMinion_crazy_3",
+"spawns": null
+},
+"684397164": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Fisherman_crazy_2",
+"spawns": null
+},
+"684714078": {
+"hitSpeedMs": 2200,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "Hunter_crazy_3",
+"spawns": null
+},
+"691975491": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "BattleHealer_crazy_3",
+"spawns": null
+},
+"696200314": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinCurseGoblin_3",
+"spawns": null
+},
+"699117260": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "ThreeMusketeers_crazy_3",
+"spawns": null
+},
+"699941628": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [
+"Golemite"
+],
+"loadTimeMs": 1500,
+"name": "Golem_crazy_3",
+"spawns": null
+},
+"701174783": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "Fisherman_crazy_3",
+"spawns": null
+},
+"701491697": {
+"hitSpeedMs": 2200,
+"leavesOnDeath": [],
+"loadTimeMs": 1500,
+"name": "Hunter_crazy_2",
+"spawns": null
+},
+"712977933": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinCurseGoblin_2",
+"spawns": null
+},
+"713927384": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 500,
+"name": "GoblinQueenTower",
+"spawns": null
+},
+"714100997": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [
+"GoblinDemolisherDeathProjectile_1"
+],
+"loadTimeMs": 600,
+"name": "GoblinDemolisher_crazy_1",
+"spawns": null
+},
+"714212024": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Gift_Delivery_Dummy",
+"spawns": null
+},
+"716719247": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [
+"Golem"
+],
+"loadTimeMs": 1500,
+"name": "Golem_crazy_2",
+"spawns": null
+},
+"719442571": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "IceWizardHeroFloatingCube",
+"spawns": null
+},
+"725530729": {
+"hitSpeedMs": 2000,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "BattleHealer_crazy_1",
+"spawns": null
+},
+"729590885": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "DarkPrinceHero_Walking",
+"spawns": null
+},
+"733496866": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [
+"Golemite"
+],
+"loadTimeMs": 1500,
+"name": "Golem_crazy_1",
+"spawns": null
+},
+"734730021": {
+"hitSpeedMs": 1300,
+"leavesOnDeath": [],
+"loadTimeMs": 300,
+"name": "Fisherman_crazy_1",
+"spawns": null
+},
+"744940923": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 2500,
+"leavesOnDeath": [],
+"loadTimeMs": 2000,
+"name": "BowlerHero",
+"spawns": null
+},
+"751554542": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 800,
+"name": "SkeletonTrooper",
+"spawns": null
+},
+"758611708": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1300,
+"name": "Pekka_crazy_3",
+"spawns": null
+},
+"763742900": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinMachine_crazy_3",
+"spawns": null
+},
+"771015556": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [],
+"loadTimeMs": 2000,
+"name": "Bowler_crazy_2",
+"spawns": null
+},
+"780520519": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinMachine_crazy_2",
+"spawns": null
+},
+"787793175": {
+"hitSpeedMs": 1925,
+"leavesOnDeath": [],
+"loadTimeMs": 1540,
+"name": "Bowler_crazy_3",
+"spawns": null
+},
+"792166946": {
+"hitSpeedMs": 1800,
+"leavesOnDeath": [],
+"loadTimeMs": 1300,
+"name": "Pekka_crazy_1",
+"spawns": null
+},
+"797298138": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "GoblinMachine_crazy_1",
+"spawns": null
+},
+"800164164": {
+"hitSpeedMs": 4000,
+"leavesOnDeath": [],
+"loadTimeMs": 3000,
+"name": "MiniZapMachine_Crazy1",
+"spawns": null
+},
+"802719296": {
+"hitSpeedMs": 1000,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "GoblinRocketSilo2",
+"spawns": null
+},
+"821348413": {
+"hitSpeedMs": 2500,
+"leavesOnDeath": [],
+"loadTimeMs": 2000,
+"name": "Bowler_crazy_1",
+"spawns": null
+},
+"833719402": {
+"hitSpeedMs": 1050,
+"leavesOnDeath": [],
+"loadTimeMs": 650,
+"name": "MiniZapMachine_Crazy3",
+"spawns": null
+},
+"85096463": {
+"hitSpeedMs": 1500,
+"leavesOnDeath": [],
+"loadTimeMs": 1100,
+"name": "MegaMinion_crazy_2",
+"spawns": null
+},
+"853052153": {
+"hitSpeedMs": 0,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "GoblinRocketSilo1",
+"spawns": null
+},
+"909097948": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"Wallbreaker"
+],
+"loadTimeMs": 0,
+"name": "Tombstone_crazy_2",
+"spawns": "Wallbreaker"
+},
+"90912677": {
+"hitSpeedMs": 1100,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "Tesla_crazy_1",
+"spawns": null
+},
+"925875567": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"Skeleton"
+],
+"loadTimeMs": 0,
+"name": "Tombstone_crazy_3",
+"spawns": "Skeleton"
+},
+"927316868": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "MegaKnight_crazy_2",
+"spawns": null
+},
+"932239209": {
+"hitSpeedMs": 600,
+"leavesOnDeath": [],
+"loadTimeMs": 400,
+"name": "Berserker",
+"spawns": null
+},
+"944094487": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "MegaKnight_crazy_3",
+"spawns": null
+},
+"957759351": {
+"hitSpeedMs": 1400,
+"leavesOnDeath": [
+"AngryBarbarians_crazy_1_barb"
+],
+"loadTimeMs": 900,
+"name": "AngryBarbarians_crazy_1_normal_ebarb",
+"spawns": null
+},
+"959430805": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [
+"Skeleton"
+],
+"loadTimeMs": 0,
+"name": "Tombstone_crazy_1",
+"spawns": "SkeletonWarrior"
+},
+"960102052": {
+"hitSpeedMs": 10000,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "Fisherman_crazy_4_MiniCage",
+"spawns": null
+},
+"964110016": {
+"abilityMaxCharges": 1,
+"hitSpeedMs": 1400,
+"leavesOnDeath": [],
+"loadTimeMs": 900,
+"name": "WizardHero_air",
+"spawns": null
+},
+"968743463": {
+"hitSpeedMs": 800,
+"leavesOnDeath": [],
+"loadTimeMs": 0,
+"name": "PrincessTower_AllRandom",
+"spawns": null
+},
+"977649725": {
+"hitSpeedMs": 1700,
+"leavesOnDeath": [],
+"loadTimeMs": 1200,
+"name": "MegaKnight_crazy_1",
+"spawns": null
+},
+"990069281": {
+"hitSpeedMs": 2100,
+"leavesOnDeath": [],
+"loadTimeMs": 1600,
+"name": "TombstoneHero_Monster_Active",
+"spawns": null
+},
+"996533940": {
+"hitSpeedMs": 1200,
+"leavesOnDeath": [],
+"loadTimeMs": 700,
+"name": "ChampionGuard",
+"spawns": null
+}
+},
+"effects": {
+"1034572331": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Small",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1046757415": {
+"hitSpeedPercent": 0,
+"name": "Witch_EV1_Heal_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1283373187": {
+"hitSpeedPercent": 0,
+"name": "SuperKnight_ShieldBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1302246328": {
+"hitSpeedPercent": 200,
+"name": "Valkyrie_crazy_3_Momentum_100",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1308166231": {
+"hitSpeedPercent": 133,
+"name": "Valkyrie_crazy_3_Momentum_33",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1310345289": {
+"hitSpeedPercent": -100,
+"name": "GiantHero_Slap_Stun",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1394962325": {
+"hitSpeedPercent": 0,
+"name": "RageBarbarianEvoGhostLifeControllerBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1403077337": {
+"hitSpeedPercent": 0,
+"name": "KingTower_CrazyArena",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"143000000": {
+"hitSpeedPercent": 0,
+"name": "SkeletonDuplication_EV1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"143000001": {
+"hitSpeedPercent": 130,
+"name": "Barbarian_EVO_Rage",
+"spawnSpeedPercent": 0,
+"speedPercent": 130
+},
+"143000002": {
+"hitSpeedPercent": 0,
+"name": "FirecrackerFireworks_EV1",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"143000003": {
+"hitSpeedPercent": 0,
+"name": "Knight_Fortify_EV1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"143000004": {
+"hitSpeedPercent": 0,
+"name": "RecruitsCharge_EV1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"143000005": {
+"hitSpeedPercent": 0,
+"name": "BatsEV1_Heal",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1433422533": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Projectile_BlowDartGoblin",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1445666772": {
+"hitSpeedPercent": 200,
+"name": "princessTower_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1451423734": {
+"hitSpeedPercent": 0,
+"name": "MinionHorde_EV1_Reapply_Shadow_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1456532256": {
+"hitSpeedPercent": 0,
+"name": "Event_Berserk_OnStartBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1457922967": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Medium_1",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1474700586": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Medium_2",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1475614006": {
+"hitSpeedPercent": 0,
+"name": "SkeletonArmy_EV1_Spectral_Invisibility_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1491478205": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Medium_3",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1491488020": {
+"hitSpeedPercent": 150,
+"name": "ThreeMusketeers_crazy_2_buff_2",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1508843548": {
+"hitSpeedPercent": 0,
+"name": "BlowdartPoisonBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1537446404": {
+"hitSpeedPercent": 200,
+"name": "kingTower_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1541820877": {
+"hitSpeedPercent": 125,
+"name": "ThreeMusketeers_crazy_2_buff_1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1577150548": {
+"hitSpeedPercent": 0,
+"name": "Knight_crazy_3_curse",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"160651983": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Large_1",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1667638521": {
+"hitSpeedPercent": 0,
+"name": "Knight_hero_IsTauntedBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1678718039": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Small_1",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1679448531": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Large",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1695495658": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Small_2",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1695637917": {
+"hitSpeedPercent": -100,
+"name": "snowball_spell_ev1_incapacitate_target",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1712273277": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Small_3",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1714434122": {
+"hitSpeedPercent": -100,
+"name": "RamRider_crazy_1_snare_no_effect",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1745352259": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_DoubleBrawler",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"177429602": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Large_2",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"1781893132": {
+"hitSpeedPercent": 0,
+"name": "Event_increase_level_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1793533575": {
+"hitSpeedPercent": 0,
+"name": "KingTower_CrazyArena_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1869453062": {
+"hitSpeedPercent": 0,
+"name": "Wizard_EV1_ShieldVFX",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"194207221": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Large_3",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"195008827": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurse",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1955287055": {
+"hitSpeedPercent": 0,
+"name": "LoveCharm",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1971544043": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Medium",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"19793033": {
+"hitSpeedPercent": 0,
+"name": "PrincessTower_CrazyArena",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"1988136752": {
+"hitSpeedPercent": 0,
+"name": "Ghost_EV1_Invisibility",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2061441367": {
+"hitSpeedPercent": 0,
+"name": "PrincessTower_CrazyArena_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2066430885": {
+"hitSpeedPercent": 0,
+"name": "ElectroWizardHero_Recovery_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2093075382": {
+"hitSpeedPercent": 0,
+"name": "SuperKnight_ShieldBuff_other",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"21227600": {
+"hitSpeedPercent": 120,
+"name": "BattleHealer_crazy_2_BUFF",
+"spawnSpeedPercent": 0,
+"speedPercent": 120
+},
+"2127091678": {
+"hitSpeedPercent": 0,
+"name": "ValkyrieHero_Charge",
+"spawnSpeedPercent": 0,
+"speedPercent": 200
+},
+"2132882366": {
+"hitSpeedPercent": 0,
+"name": "Ghost_EV1_Summon_Invisibility",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2138657952": {
+"hitSpeedPercent": 0,
+"name": "crazy_SlightReach",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2141322421": {
+"hitSpeedPercent": -100,
+"name": "GoblinCage_EV1_incapacitate_target",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2169370302": {
+"hitSpeedPercent": 0,
+"name": "BowlerHero_ability_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": -100
+},
+"2180748724": {
+"hitSpeedPercent": -100,
+"name": "Hunter_EV1_bear_trap_snare_no_effect",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2190709727": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_XLarge_1",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2203678362": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurseDamage",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"2206049554": {
+"hitSpeedPercent": 0,
+"name": "Berserker_crazy_1_Heal",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2207487346": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_XLarge_2",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2223538569": {
+"hitSpeedPercent": 0,
+"name": "Lightning_crazy3_register_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2224264965": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_XLarge_3",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2243219435": {
+"hitSpeedPercent": 0,
+"name": "ElectroGiant_crazy_1_tornado_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2284422054": {
+"hitSpeedPercent": -30,
+"name": "IceWizardHeroCold",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"2289170406": {
+"hitSpeedPercent": -100,
+"name": "RamRider_crazy_1_snare_medium",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2290940711": {
+"hitSpeedPercent": 0,
+"name": "BolaSnare_crazy_1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2307718330": {
+"hitSpeedPercent": 0,
+"name": "BolaSnare_crazy_2",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2318134927": {
+"hitSpeedPercent": 0,
+"name": "Tombstone_hero_Monster_NoAttacksBuff",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2388168080": {
+"hitSpeedPercent": 0,
+"name": "crazy_IronWall",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"239689206": {
+"hitSpeedPercent": -100,
+"name": "Tesla_EV1_WithDamage",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2419224448": {
+"hitSpeedPercent": 0,
+"name": "DarkMagicAOE_Damage_lv1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2428333743": {
+"hitSpeedPercent": 0,
+"name": "BabyDragon_EV1_wind_buff_negative",
+"spawnSpeedPercent": 0,
+"speedPercent": -30
+},
+"2452779686": {
+"hitSpeedPercent": 0,
+"name": "DarkMagicAOE_Damage_lv3",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2458410394": {
+"hitSpeedPercent": 0,
+"name": "ElectroWizardHero_Ability_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 100
+},
+"2469557305": {
+"hitSpeedPercent": 0,
+"name": "DarkMagicAOE_Damage_lv2",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2523220774": {
+"hitSpeedPercent": 0,
+"name": "JumpHack_Ignore_Pushback_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2598058465": {
+"hitSpeedPercent": 0,
+"name": "BushInvisibility",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2613881686": {
+"hitSpeedPercent": 0,
+"name": "ThreeMusketeers_crazy_1_target_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2616709981": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_No_Effect",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2617692512": {
+"hitSpeedPercent": -100,
+"name": "IceWizardHero_FreezeBuff_dummy",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2624462219": {
+"hitSpeedPercent": -30,
+"name": "IceGolemiteHero_Slow_Buff_Medium",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"2741340854": {
+"hitSpeedPercent": 170,
+"name": "Berserk_Rage",
+"spawnSpeedPercent": 170,
+"speedPercent": 170
+},
+"2743218559": {
+"hitSpeedPercent": -50,
+"name": "Poison_buff_crazy3",
+"spawnSpeedPercent": -50,
+"speedPercent": -50
+},
+"2764112210": {
+"hitSpeedPercent": 0,
+"name": "Golem_crazy_1_shield_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2778511204": {
+"hitSpeedPercent": 200,
+"name": "LittlePrinceLvl1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2778964406": {
+"hitSpeedPercent": 0,
+"name": "RageDummyBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2785734344": {
+"hitSpeedPercent": -100,
+"name": "buff_goblinstein_doctor",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2825019922": {
+"hitSpeedPercent": 165,
+"name": "ronin_crazy_1_rage_buff",
+"spawnSpeedPercent": 165,
+"speedPercent": 130
+},
+"2880762142": {
+"hitSpeedPercent": 0,
+"name": "Lightning_crazy2_slow_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": -75
+},
+"2912964542": {
+"hitSpeedPercent": 0,
+"name": "MegaMinionHeroBuffForBots",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2914410171": {
+"hitSpeedPercent": -100,
+"name": "IceWizardHero_FreezeBuff",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"2930132384": {
+"hitSpeedPercent": 0,
+"name": "VoodooCurse_crazy_3",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2931868889": {
+"hitSpeedPercent": -30,
+"name": "IceGolemiteHero_Slow_Buff_Tower",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"2935183490": {
+"hitSpeedPercent": 0,
+"name": "crazy_ChickenRun",
+"spawnSpeedPercent": 0,
+"speedPercent": 200
+},
+"2946910003": {
+"hitSpeedPercent": 0,
+"name": "VoodooCurse_crazy_2",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"2963687622": {
+"hitSpeedPercent": 0,
+"name": "VoodooCurse_crazy_1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3002037164": {
+"hitSpeedPercent": 0,
+"name": "MiniPekkaHero_buff_for_tag",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3021197": {
+"hitSpeedPercent": 0,
+"name": "ElectroGiant_EV1_Pulse_Debuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"304378743": {
+"hitSpeedPercent": 0,
+"name": "crazy_FullFire",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3064094771": {
+"hitSpeedPercent": 0,
+"name": "PekkaEV1_HealMin",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3119630377": {
+"hitSpeedPercent": 0,
+"name": "WizardHero_MiniTornadoBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3134565700": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurseDamage_3",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3151343319": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurseDamage_2",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3168120938": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurseDamage_1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3181413909": {
+"hitSpeedPercent": 0,
+"name": "ChefTower_increase_level_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3226769646": {
+"hitSpeedPercent": 0,
+"name": "WizardHeroAbilityBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 150
+},
+"323382977": {
+"hitSpeedPercent": 300,
+"name": "LittlePrinceLvlMax",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3261942469": {
+"hitSpeedPercent": 0,
+"name": "HeroWizardNoMove",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3263358259": {
+"hitSpeedPercent": 0,
+"name": "GoblinDemolisher_ResetTargetBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3273701983": {
+"hitSpeedPercent": 0,
+"name": "Event_FreezeTimer",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3275137455": {
+"hitSpeedPercent": -100,
+"name": "MysteryBuff_ZapFreeze",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3323041387": {
+"hitSpeedPercent": 0,
+"name": "ValkyrieHero_Damage_Reduction_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3335868329": {
+"hitSpeedPercent": 0,
+"name": "MegaMinion_hero_Damage_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3336856266": {
+"hitSpeedPercent": 300,
+"name": "crazy_LightningStrike",
+"spawnSpeedPercent": 300,
+"speedPercent": 0
+},
+"3406104081": {
+"hitSpeedPercent": 166,
+"name": "Valkyrie_crazy_3_Momentum_66",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3414629731": {
+"hitSpeedPercent": 0,
+"name": "Poison_buff_crazy2_8",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"3419469910": {
+"hitSpeedPercent": 100,
+"name": "IgnoreBarrel",
+"spawnSpeedPercent": 100,
+"speedPercent": 100
+},
+"3433981347": {
+"hitSpeedPercent": 0,
+"name": "BabyDragon_EV1_wind_buff_positive",
+"spawnSpeedPercent": 0,
+"speedPercent": 130
+},
+"3434482317": {
+"hitSpeedPercent": 0,
+"name": "PekkaEV1_HealMax",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3450114972": {
+"hitSpeedPercent": -100,
+"name": "RamRider_crazy_1_snare_small",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3452248914": {
+"hitSpeedPercent": -100,
+"name": "Hunter_EV1_bear_trap_snare_small",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3478616679": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurse_1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"347869696": {
+"hitSpeedPercent": -35,
+"name": "snowball_spell_ev1_hit",
+"spawnSpeedPercent": -35,
+"speedPercent": -35
+},
+"3494296693": {
+"hitSpeedPercent": 0,
+"name": "Valkyrie_MiniTornado_EV1_BUFF",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3495394298": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurse_2",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3499778881": {
+"hitSpeedPercent": -30,
+"name": "IceWizardHeroSlow",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"351031272": {
+"hitSpeedPercent": -100,
+"name": "electro_dragon_hit_buff",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3512171917": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurse_3",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3543190603": {
+"hitSpeedPercent": -30,
+"name": "IceGolemiteHero_Slow_Buff_Small",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"3551419423": {
+"hitSpeedPercent": 0,
+"name": "EliteArcherHero_Ability_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3565628302": {
+"hitSpeedPercent": 0,
+"name": "Poison_buff_crazy2_3",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"3582405921": {
+"hitSpeedPercent": 0,
+"name": "Poison_buff_crazy2_2",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"3588250062": {
+"hitSpeedPercent": -100,
+"name": "Hunter_EV1_bear_trap_snare_large",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3599183540": {
+"hitSpeedPercent": 0,
+"name": "Poison_buff_crazy2_5",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"3604381780": {
+"hitSpeedPercent": -33,
+"name": "MinionHorde_EV1_GhostBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": -33
+},
+"3615961159": {
+"hitSpeedPercent": 0,
+"name": "Poison_buff_crazy2_4",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"3622977139": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_XXLarge",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3632738778": {
+"hitSpeedPercent": 0,
+"name": "Poison_buff_crazy2_7",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"3632976205": {
+"hitSpeedPercent": -75,
+"name": "MegaMinion_crazy_2_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": -75
+},
+"3636674466": {
+"hitSpeedPercent": 0,
+"name": "BossBandit_ability_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3638022401": {
+"hitSpeedPercent": 0,
+"name": "GoblinHero_Last_To_Fall_Override_Effect_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3638384568": {
+"hitSpeedPercent": 0,
+"name": "IceSpirits_Target_EV1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3649516397": {
+"hitSpeedPercent": 0,
+"name": "Poison_buff_crazy2_6",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"3763506163": {
+"hitSpeedPercent": -30,
+"name": "IceGolemiteHero_Slow_Buff_Large",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"3769343149": {
+"hitSpeedPercent": 0,
+"name": "PekkaEV1_HealMed",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3788843891": {
+"hitSpeedPercent": -100,
+"name": "ValkyrieHero_Forbid_Attack_After_Whirlwind_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3867423400": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Base_2",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"387862703": {
+"hitSpeedPercent": 0,
+"name": "ImmuneToWeakPushback",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3878784570": {
+"hitSpeedPercent": 0,
+"name": "crazy_ThreadtheNeedle",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3884201019": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Base_3",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3891548165": {
+"hitSpeedPercent": -100,
+"name": "Fisherman_crazy_4_incapacitate_target",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3898303697": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Base",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3917756257": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_Base_1",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3941849001": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Poison",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"3979700331": {
+"hitSpeedPercent": 0,
+"name": "Cannon_EV1_barrage_damage_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"3989602366": {
+"hitSpeedPercent": -100,
+"name": "Event_Freeze",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"3997667108": {
+"hitSpeedPercent": 0,
+"name": "WarmUp",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"4078945797": {
+"hitSpeedPercent": -100,
+"name": "RamRider_crazy_2_snare_medium",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"4080558972": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_No_Effect_2",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"4097336591": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_No_Effect_3",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"4130891829": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_No_Effect_1",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"4144055361": {
+"hitSpeedPercent": 0,
+"name": "Tornado_crazy2_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"4149650028": {
+"hitSpeedPercent": 0,
+"name": "goblinstein_doctor_aura",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"4203217716": {
+"hitSpeedPercent": 0,
+"name": "GhostInvisibility",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"4217937878": {
+"hitSpeedPercent": 0,
+"name": "crazy_FatalStrike",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"4220817334": {
+"hitSpeedPercent": 200,
+"name": "crazy_UnmatchedSpeed",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"4224257620": {
+"hitSpeedPercent": 0,
+"name": "Event_LoveBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"422676021": {
+"hitSpeedPercent": -35,
+"name": "snowball_spell_ev1_after_release",
+"spawnSpeedPercent": -35,
+"speedPercent": -35
+},
+"4248240435": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Projectile_SpearGoblin",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"4272321527": {
+"hitSpeedPercent": -100,
+"name": "Knight_crazy_2_stun",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"427242469": {
+"hitSpeedPercent": 135,
+"name": "NOTINUSEBUFF7",
+"spawnSpeedPercent": 135,
+"speedPercent": 135
+},
+"438379653": {
+"hitSpeedPercent": 0,
+"name": "crazy_LifeSpring",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"444020088": {
+"hitSpeedPercent": 135,
+"name": "NOTINUSEBUFF8",
+"spawnSpeedPercent": 135,
+"speedPercent": 135
+},
+"45974061": {
+"hitSpeedPercent": -100,
+"name": "RamRider_crazy_2_snare_small",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"460797707": {
+"hitSpeedPercent": 135,
+"name": "NOTINUSEBUFF9",
+"spawnSpeedPercent": 135,
+"speedPercent": 135
+},
+"462958281": {
+"hitSpeedPercent": -100,
+"name": "RamRider_crazy_2_snare_large",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"46669444": {
+"hitSpeedPercent": -100,
+"name": "RamRider_crazy_1_snare_large",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"481475833": {
+"hitSpeedPercent": 0,
+"name": "Earthquake_crazy2_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": -50
+},
+"487153463": {
+"hitSpeedPercent": 0,
+"name": "ValkyrieHero_AttackChain",
+"spawnSpeedPercent": 0,
+"speedPercent": 250
+},
+"495282289": {
+"hitSpeedPercent": 0,
+"name": "Hunter_crazy_2_Invisibility",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"501685361": {
+"hitSpeedPercent": -30,
+"name": "IceGolemiteHero_Slow_Buff_Base",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"533437219": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_XLarge",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"549368524": {
+"hitSpeedPercent": -100,
+"name": "Hunter_EV1_bear_trap_snare_medium",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"600577979": {
+"hitSpeedPercent": -100,
+"name": "RamRider_crazy_2_snare_no_effect",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"607335421": {
+"hitSpeedPercent": 0,
+"name": "Tombstone_hero_Monster_StandStillBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": -100
+},
+"628653024": {
+"hitSpeedPercent": 0,
+"name": "AxeMan_crazy_1_tornado",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"65737816": {
+"hitSpeedPercent": 0,
+"name": "MegaMinion_crazy_3_invisible",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"752737903": {
+"hitSpeedPercent": 0,
+"name": "GoblinDemolisher_ResetTargetBuff_1",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"769515522": {
+"hitSpeedPercent": 0,
+"name": "GoblinDemolisher_ResetTargetBuff_2",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"780096648": {
+"hitSpeedPercent": 0,
+"name": "ElectroWizardHero_Recovery_Root_Buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"841002743": {
+"hitSpeedPercent": 300,
+"name": "BerserkerHero_buff",
+"spawnSpeedPercent": 200,
+"speedPercent": 150
+},
+"851182504": {
+"hitSpeedPercent": 0,
+"name": "Valkyrie_NotPushed_BUF",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"859737771": {
+"hitSpeedPercent": 0,
+"name": "ronin_crazy_2_shield_buff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"862922673": {
+"hitSpeedPercent": 0,
+"name": "RageBarbarianEvoGhostForeverInvisibleBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"884875717": {
+"hitSpeedPercent": 0,
+"name": "Witch_EV1_Healing_Skeleton_Tint",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000000": {
+"hitSpeedPercent": 130,
+"name": "Rage",
+"spawnSpeedPercent": 130,
+"speedPercent": 130
+},
+"9000001": {
+"hitSpeedPercent": -100,
+"name": "Freeze",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"9000002": {
+"hitSpeedPercent": 0,
+"name": "Poison",
+"spawnSpeedPercent": 0,
+"speedPercent": -15
+},
+"9000003": {
+"hitSpeedPercent": -30,
+"name": "IceWizardSlowDown",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"9000004": {
+"hitSpeedPercent": -100,
+"name": "ZapFreeze",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"9000005": {
+"hitSpeedPercent": 0,
+"name": "Tornado",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000006": {
+"hitSpeedPercent": -100,
+"name": "Clone",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"9000007": {
+"hitSpeedPercent": 0,
+"name": "Heal",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000008": {
+"hitSpeedPercent": -100,
+"name": "Stun",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"9000009": {
+"hitSpeedPercent": 0,
+"name": "Invisibility",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000010": {
+"hitSpeedPercent": 130,
+"name": "RageModeRage",
+"spawnSpeedPercent": 130,
+"speedPercent": 130
+},
+"9000011": {
+"hitSpeedPercent": 0,
+"name": "PoisonModePoison",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000012": {
+"hitSpeedPercent": -30,
+"name": "IceWizardCold",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"9000013": {
+"hitSpeedPercent": 0,
+"name": "Earthquake",
+"spawnSpeedPercent": 0,
+"speedPercent": -50
+},
+"9000014": {
+"hitSpeedPercent": 0,
+"name": "SuperEliteArcherCharm",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000015": {
+"hitSpeedPercent": 0,
+"name": "BolaSnare",
+"spawnSpeedPercent": 0,
+"speedPercent": -70
+},
+"9000016": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurseFriend",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000017": {
+"hitSpeedPercent": 0,
+"name": "GoldenKnightCharge",
+"spawnSpeedPercent": 0,
+"speedPercent": 200
+},
+"9000018": {
+"hitSpeedPercent": 0,
+"name": "GoblinCurseFoe",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000019": {
+"hitSpeedPercent": 0,
+"name": "InvisibilityRemoveOnAttack",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000020": {
+"hitSpeedPercent": 0,
+"name": "LevelUp",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000021": {
+"hitSpeedPercent": 0,
+"name": "TripleDamage",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000022": {
+"hitSpeedPercent": 0,
+"name": "ShieldBoostMonk",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000023": {
+"hitSpeedPercent": -100,
+"name": "ContinueFreeze",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"9000024": {
+"hitSpeedPercent": -100,
+"name": "ElectroGiantZapFreeze",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"9000025": {
+"hitSpeedPercent": 0,
+"name": "GrowthBoost",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000026": {
+"hitSpeedPercent": 0,
+"name": "ShieldBoost",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000027": {
+"hitSpeedPercent": 0,
+"name": "DummyCollisionBoostEpic",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000028": {
+"hitSpeedPercent": -75,
+"name": "FireballProjectile",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000029": {
+"hitSpeedPercent": 0,
+"name": "DropBomb",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000030": {
+"hitSpeedPercent": 0,
+"name": "HealSpiritBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000031": {
+"hitSpeedPercent": 170,
+"name": "Neutral_Rage",
+"spawnSpeedPercent": 170,
+"speedPercent": 170
+},
+"9000032": {
+"hitSpeedPercent": 0,
+"name": "BattleHealerSpawnBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000033": {
+"hitSpeedPercent": 0,
+"name": "SuperArcherTornado",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000034": {
+"hitSpeedPercent": 280,
+"name": "ArcherQueenRapid",
+"spawnSpeedPercent": 0,
+"speedPercent": -25
+},
+"9000035": {
+"hitSpeedPercent": 0,
+"name": "PancakesCurse",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000036": {
+"hitSpeedPercent": 0,
+"name": "BattleHealerSelf",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000037": {
+"hitSpeedPercent": 0,
+"name": "VoodooCurse",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000038": {
+"hitSpeedPercent": 0,
+"name": "BattleHealerAll",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000039": {
+"hitSpeedPercent": 170,
+"name": "SuperRage",
+"spawnSpeedPercent": 170,
+"speedPercent": 170
+},
+"9000040": {
+"hitSpeedPercent": 0,
+"name": "HealModeHeal",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000042": {
+"hitSpeedPercent": 0,
+"name": "SuperMiniPekkaPancakesHeal",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000043": {
+"hitSpeedPercent": 0,
+"name": "SuperHogJumpCharge",
+"spawnSpeedPercent": 0,
+"speedPercent": 200
+},
+"9000045": {
+"hitSpeedPercent": 0,
+"name": "InvisibilityTemp",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000046": {
+"hitSpeedPercent": 200,
+"name": "DarkElixirBuff",
+"spawnSpeedPercent": 200,
+"speedPercent": 200
+},
+"9000047": {
+"hitSpeedPercent": 0,
+"name": "RegenT",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000048": {
+"hitSpeedPercent": 135,
+"name": "PrinceRageBuff1",
+"spawnSpeedPercent": 135,
+"speedPercent": 135
+},
+"9000049": {
+"hitSpeedPercent": 170,
+"name": "PrinceRageBuff2",
+"spawnSpeedPercent": 170,
+"speedPercent": 170
+},
+"9000050": {
+"hitSpeedPercent": 230,
+"name": "PrinceRageBuff3",
+"spawnSpeedPercent": 230,
+"speedPercent": 230
+},
+"9000051": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Spawn_Skeleton",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000052": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Projectile_Witch",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000053": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Projectile_Bomber",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000054": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Projectile_BombTower",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000055": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_DeathSpawn_Skeleton",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000056": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Projectile_SkeletonDragon",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000057": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Spawn_Hog",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000058": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Projectile_Axeman",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000059": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Heal",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000060": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_Invisibility",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000061": {
+"hitSpeedPercent": 0,
+"name": "Event_Global_VoodooCurse",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000062": {
+"hitSpeedPercent": 0,
+"name": "SkeletonCurseFriend",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000063": {
+"hitSpeedPercent": 0,
+"name": "SkeletonCurseFoe",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000064": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_DeathSpawn_Bomb",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"9000065": {
+"hitSpeedPercent": 0,
+"name": "MysteryBuff_DeathSpawn_Wallbreaker",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"93293732": {
+"hitSpeedPercent": 0,
+"name": "Knight_hero_AbilitySelfBuff",
+"spawnSpeedPercent": 0,
+"speedPercent": 0
+},
+"949768197": {
+"hitSpeedPercent": -95,
+"name": "ronin_reflect_stun_buff",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"961856815": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_XXLarge_1",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"978634434": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_XXLarge_2",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+},
+"994553349": {
+"hitSpeedPercent": -30,
+"name": "IceWizardHero_SlowBuff",
+"spawnSpeedPercent": -30,
+"speedPercent": -30
+},
+"995412053": {
+"hitSpeedPercent": -100,
+"name": "Vines_Trap_Snare_XXLarge_3",
+"spawnSpeedPercent": -100,
+"speedPercent": -100
+}
+},
+"names": {
+"10000000": "FireballSpell",
+"10000001": "KingProjectile",
+"10000002": "ArcherArrow",
+"10000003": "TowerPrincessProjectile",
+"10000004": "ArrowsSpell",
+"10000005": "ArrowsSpellDeco",
+"10000006": "TowerCannonball",
+"10000007": "MinionSpit",
+"10000008": "MortarProjectile",
+"10000009": "WitchProjectile",
+"10000010": "BombSkeletonProjectile",
+"10000011": "BombTowerProjectile",
+"10000012": "RocketSpell",
+"10000013": "GoblinBarrelSpell",
+"10000014": "MusketeerProjectile",
+"10000015": "BabyDragonProjectile",
+"10000016": "chr_wizardProjectile",
+"10000017": "xbow_projectile",
+"10000018": "LighningSpell",
+"10000019": "SpearGoblinProjectile",
+"10000020": "ice_wizardProjectile",
+"10000021": "RoyalGiantProjectile",
+"10000022": "PrincessProjectile",
+"10000023": "PrincessProjectileDeco",
+"10000024": "LavaHoundProjectile",
+"10000025": "LavaPupProjectile",
+"10000026": "FireSpiritsProjectile",
+"10000027": "ZapMachineProjectile",
+"10000028": "SneakyArcherArrow",
+"10000029": "BowlerProjectile",
+"10000030": "IceSpiritsProjectile",
+"10000031": "LogProjectile",
+"10000032": "LogProjectileRolling",
+"10000033": "MegaMinionSpit",
+"10000034": "BlowdartGoblinProjectile",
+"10000035": "AxeManProjectile",
+"10000036": "BatProjectile",
+"10000037": "GunnerProjectile",
+"10000038": "MovingCannonProjectile",
+"10000039": "DartBarrellProjectile",
+"10000040": "MegaKnightAppear",
+"10000041": "BarbLogProjectile",
+"10000042": "BarbLogProjectileRolling",
+"10000043": "EliteArcherArrow",
+"10000044": "HunterProjectile",
+"10000045": "ZapSpiritProjectile",
+"10000046": "MegaCannonProjectile",
+"10000047": "CaptureTowerProjectile",
+"10000048": "RascalGirlProjectile",
+"10000049": "SnowballSpell",
+"10000050": "RamRiderBola",
+"10000051": "ElectroDragonProjectile",
+"10000052": "MortarMultiProjectile",
+"10000053": "MonkPushback",
+"10000054": "PhoenixFireball",
+"10000055": "SuperEliteArcherArrow",
+"10000056": "GoblinProjectile",
+"10000057": "GoblinMorphProjectile",
+"10000058": "BlowdartGoblinProjectileParty",
+"10000059": "SpearGoblinPartyProjectile",
+"10000060": "AirBowProjectile",
+"10000061": "GoblinBarrel",
+"10000062": "FireWallProjectile",
+"10000063": "FireWallMovingProjectile",
+"10000064": "FishermanProjectile",
+"10000065": "WallbreakerProjectile",
+"10000066": "BalloonProjectile",
+"10000067": "ThrowBombProjectile",
+"10000068": "ThrowBombProjectile2",
+"10000069": "CWTXbowProjectile",
+"10000070": "ClanWarsSpawnFlareProjectile",
+"10000071": "FirecrackerProjectile",
+"10000072": "FirecrackerExplosion",
+"10000073": "ArcherQueenArrow",
+"10000074": "SuperWitchProjectile",
+"10000075": "SuperArcherChargeArrow",
+"10000077": "HealSpiritProjectile",
+"10000079": "FireballSpellRocketMan",
+"10000080": "VoodooProjectile",
+"10000081": "RoyalDeliveryProjectile",
+"10000082": "SkeletonDragonProjectile",
+"10000083": "SuperMiniPekkaHit",
+"10000084": "ElectroSpiritProjectile",
+"10000085": "BarbarianLauncherProjectile",
+"10000086": "ArcherQueenArrow_Chess",
+"10000087": "EliteArcherArrow_Chess",
+"10000088": "BombTowerProjectile_Chess",
+"10000089": "MysteryBuff_WitchProjectile",
+"10000090": "MysteryBuff_BombSkeletonProjectile",
+"10000091": "MysteryBuff_BombTowerProjectile",
+"10000092": "MysteryBuff_SkeletonDragonProjectile",
+"10000093": "MysteryBuff_AxeManProjectile",
+"1033984359": "GoblinDemolisherDeathProjectile_2",
+"1035150292": "Gift_Delivery_AEO",
+"1042780819": "BombSkeletonProjectile_EV1",
+"1050761978": "GoblinDemolisherDeathProjectile_1",
+"1057144624": "ElectroGiant_crazy_1_tornado",
+"106603643": "BalloonBombExplosion",
+"1069132174": "MegaKnight_chaos_mega_punch_appear",
+"1077577377": "MightyMinerExplosion",
+"1117045737": "MegaMinion_crazy_2_projectile",
+"1126221396": "CancelTauntAEO_1",
+"1129743725": "prj_goblinstein_doctor",
+"1137806876": "Earthquake_crazy2",
+"1140395765": "Rocket_chaos_tactical_nuke",
+"1144163961": "Firecracker_crazy_1_projectile_explosion_projectile",
+"1154584495": "Earthquake_crazy3",
+"1176554253": "CancelTauntAEO_2",
+"1178810398": "MysteryBuff_BlowdartGoblinProjectile",
+"1188869298": "ThreeMusketeers_crazy_1_projectile",
+"1205895857": "BushStatic",
+"1224720465": "Bowler_crazy_3_projectile",
+"123838959": "Cannon_EV1_barrage_visualizer_JULIO",
+"124691076": "ElectroWizardZap_crazy_2",
+"1271009044": "WallbreakerBarrelExplosion_EV1",
+"1271870008": "Hunter_crazy_1_Projectile",
+"129331152": "TowerKnifeThrowerProjectile",
+"1308023848": "Vines_AeO_crazy_1",
+"1324368629": "electro_wizard_crazy_1_lightning_chain",
+"1337499829": "GoblinCurseBase",
+"1341579086": "Vines_AeO_crazy_3",
+"1341872103": "ElectroGiant_EV1_Pulse_AEO",
+"134980735": "Phoenix_crazy_1_projectile_1",
+"1358356705": "Vines_AeO_crazy_2",
+"1359854493": "Bowler_crazy_2_projectile_2",
+"1364089185": "Cannon_EV1_barrage_aeo_fast",
+"1398066136": "WallbreakerProjectile_EV1",
+"141000000": "EvoRoyalGiantPush_EV1",
+"141000001": "FirecrackerFireworksBig_EV1",
+"141000002": "FirecrackerFireworksSmall_EV1",
+"141468695": "ElectroWizardZap_crazy_3",
+"142000000": "RoyalGiantProjectile_EV1",
+"142000001": "FirecrackerProjectile_EV1",
+"142000002": "FirecrackerExplosion_EV1",
+"142000003": "MortarProjectile_EV1",
+"1458803806": "ArrowsSpell_crazy2_dummy_aeo",
+"146775792": "Giant_Crazy_1_RollingProjectile",
+"1469479293": "Earthquake_crazy3_tornado_aeo",
+"147778104": "GolemiteDeathExplosion",
+"147930668": "BlowDartPoisonAeO_fullDamage",
+"1483603855": "ElectroDragonProjectile_chaos_3",
+"1488125748": "Rage_crazy_3",
+"1489404162": "Wizard_EV1_ShieldLostExplosion",
+"1504903367": "Rage_crazy_2",
+"1521680986": "Rage_crazy_1",
+"1534679551": "Tesla_EV1_AppearStun",
+"1586905713": "FireballSpell_crazy3_AEO",
+"162430037": "Cannon_EV1_barrage_visualizer_slow",
+"1627348184": "Zap_crazy2",
+"1644125803": "Zap_crazy3",
+"1644972558": "RamRider_crazy_2_bola",
+"1658451899": "RoyalDeliveryArea_crazy_1",
+"1675229518": "RoyalDeliveryArea_crazy_2",
+"1677681041": "Zap_crazy1",
+"1683711162": "CannoneerProjectile",
+"1687922605": "Event_Global_Lightning_Strike",
+"1692007137": "RoyalDeliveryArea_crazy_3",
+"1701558086": "Lightning_crazy2_projectile",
+"1719409909": "IceWizardHero_FreezeAeo_Dummy",
+"1722666911": "BabyDragon_crazy_1_Spawn_dummy_AEO",
+"1726133257": "GoblinMachineRocketProjectile",
+"1730725308": "TriWizardSpawn",
+"175023933": "ElectroWizardZap_crazy_1",
+"178467383": "Skeleton_chaos_2",
+"1784736567": "BombTower_crazy_1_death_last_resort_projectile",
+"1788981226": "ZapMachineProjectile_chaos_1",
+"1796070979": "Zap_crazy2_Lighning",
+"1806639480": "FireballSpell_crazy1",
+"1840194718": "FireballSpell_crazy3",
+"1843657342": "tesla_crazy_3_chain_attack_projectile",
+"1856972337": "FireballSpell_crazy2",
+"1868466268": "BarbLogProjectile_crazy2",
+"1869306071": "HealSpirit_Aeo_2",
+"1876937608": "electro_dragon_ev1_lightning_1_continued",
+"1879448937": "Event_Global_Invisibility_Setup",
+"1885243887": "BarbLogProjectile_crazy3",
+"1920492042": "GolemDeathExplosion",
+"1925389688": "IceSpiritsAOE_EV1",
+"1926956041": "Event_Global_Freeze_Setup",
+"1939552292": "electro_wizard_crazy_2_lightning_chain",
+"1956705544": "Graveyard_crazy_1",
+"1961508891": "Event_Global_Freeze",
+"1966618565": "MegaMinionHeroProjectile",
+"1982660862": "IceWizardHero_FreezeAeo",
+"1990208044": "MysteryBuff_SpearGoblinProjectile",
+"1990260782": "Graveyard_crazy_3",
+"1992879657": "Event_Global_Rage",
+"2007038401": "Graveyard_crazy_2",
+"2026168656": "GoblinMachine_crazy_2Projectile_mini",
+"2027482167": "SnowballSpell_EV1",
+"203483050": "ThrownBombExplosion",
+"2039629018": "Event_Global_Heal",
+"2041910944": "GoblinCurse_crazy_3",
+"2042914859": "FishermanProjectile_crazy_4",
+"204385581": "BabyGoblin_Projectile",
+"2057465491": "CommonBombExplosion",
+"2057965344": "CancelTauntAEO",
+"2058688563": "GoblinCurse_crazy_2",
+"2075466182": "GoblinCurse_crazy_1",
+"2093247716": "FishermanProjectile_crazy_1",
+"2110612596": "ice_wizardProjectile_crazy_1",
+"2119760969": "Cannon_EV1_barrage_projectile",
+"2126476125": "AxeMan_crazy_1_tornado",
+"212668208": "LittlePrinceProjectile",
+"2130744909": "ArrowsSpell_crazy3_projectile",
+"2136241058": "Event_Global_Lightning",
+"2143580573": "FishermanProjectile_crazy_2",
+"21455366": "BowlerHero_SiegeProjectile",
+"2153002544": "RoyalDelivery",
+"2160945453": "ice_wizardProjectile_crazy_2",
+"216888080": "BombTower_BetterAimProjectile",
+"2173465739": "BalloonHero_Skeletrooper_Projectile",
+"2178282217": "Giant_Crazy_1_Projectile",
+"2185747298": "GoblinDemolisherProjectile",
+"2187740904": "ChefTower_spatula_projectile",
+"2189061934": "Vines_AeO",
+"2197291401": "Ghost_EV1_Summon_Damage_Area",
+"22000000": "Rage",
+"22000001": "Freeze",
+"22000002": "Lightning",
+"22000003": "Zap",
+"22000004": "Poison",
+"22000005": "BarbarianRage",
+"22000006": "Graveyard",
+"22000007": "FreezeIceGolemite",
+"22000008": "Tornado",
+"22000009": "Clone",
+"22000010": "Heal",
+"22000011": "IceWizardCold",
+"22000012": "SuperWitchCurse",
+"22000013": "GoldenKnightShield",
+"22000014": "Earthquake",
+"22000015": "SkeletonKingGraveyard",
+"22000016": "Deflect",
+"22000017": "GlobalClone",
+"22000024": "BoostRageBottle",
+"22000025": "BoostCloneBottle",
+"22000026": "ElectroWizardZap",
+"22000028": "ElixirDrop",
+"22000029": "GraveyardOrb",
+"22000030": "HealSpirit",
+"22000031": "BattleHealerHeal",
+"22000032": "SuperFreezeIceGolemite",
+"22000033": "SuperMiniPekkaPancakesHeal",
+"22000034": "RoyalDeliveryArea",
+"22000035": "SuperArcherChargePull",
+"22000038": "BoostInvisibilityBottle",
+"22000039": "InvisibilityArea",
+"22000040": "BoostHealBottle",
+"22000041": "BoostLevelUp",
+"22000042": "BoostShieldBottle",
+"22000043": "ShieldArea",
+"22000044": "SantaPresentBoostClone",
+"22000045": "RageDamage",
+"22000046": "BarbarianRageDamage",
+"22000047": "SantaPresentBoostHeal",
+"22000048": "SantaPresentBoostInvisibility",
+"22000049": "SantaPresentBoostRage",
+"22000050": "GoblinMorphAOEFriend",
+"22000052": "GoblinMorphAOEFoe",
+"22000053": "GoblinMorphAOEDamage",
+"22000054": "BoostRageBottle_Battleground",
+"22000055": "BoostCloneBottle_Battleground",
+"22000056": "BoostInvisibilityBottle_Battleground",
+"22000057": "BoostHealBottle_Battleground",
+"22000058": "MegaDeflect",
+"22000059": "MegaDeflectBuff",
+"22000060": "DarkElixirAOE",
+"22000061": "BoostAOE_TrickOrTreat_Pekka",
+"22000062": "BoostAOE_TrickOrTreat_Bomb",
+"22000063": "BoostAOE_TrickOrTreat_Clone",
+"22000064": "BoostAOE_TrickOrTreat_Elixir",
+"22000065": "BoostAOE_TrickOrTreat_Skeletons",
+"22000066": "BoostAOE_TrickOrTreat_SuperRage",
+"22000067": "TrickOrTreat_Bomb_AOE",
+"22000068": "Morph_SkeletonsFriend_AOE",
+"22000069": "Morph_SkeletonsFoe_AOE",
+"22000070": "Morph_SkeletonsDamage_AOE",
+"22000071": "SuperRage_AOE",
+"2213760010": "EV1_Witch_Projectile",
+"2217261987": "Event_Invisibility",
+"2263508370": "BowlerHeroProjectile",
+"2271444871": "RageDamage_crazy_1",
+"2288222490": "RageDamage_crazy_2",
+"2288739150": "Earthquake_crazy1_spawner",
+"2303508963": "MusketeerTurret_KnockBack",
+"2305000109": "RageDamage_crazy_3",
+"2315370704": "Lightning_crazy3",
+"2321330973": "EliteArcherHero_Ability_Triple_Shot_Projectile",
+"2322560014": "SuspiciousBush_DummyAEO",
+"2332148323": "Lightning_crazy2",
+"2348925942": "Lightning_crazy1",
+"2378118283": "BalloonHeroBombExplosion",
+"2385032824": "DarkWitch_crazy_1_GlobalBats",
+"2389412935": "Furnace_Rework_LongRange_Projectile",
+"239847199": "VoodooProjectile_SpookyChess",
+"240348318": "Cannon_EV1_barrage_visualizer_fast",
+"2405813567": "RoyalHogs_crazy_3_death_projectile",
+"2432756384": "FireballSpell_chaos_meteor_child_1",
+"2444231278": "BowlerHero_SiegeProjectile_CloseRange",
+"2449674253": "FireballSpell_crazy2_mirror",
+"2450137364": "LogProjectile_crazy1",
+"2451055628": "MegaKnight_EV1_appear",
+"2455606742": "Poison_crazy2_2",
+"2466311622": "FireballSpell_chaos_meteor_child_3",
+"2472384361": "Poison_crazy2_3",
+"2481178353": "Event_Rage",
+"2483089241": "FireballSpell_chaos_meteor_child_2",
+"2483692602": "LogProjectile_crazy3",
+"2489161980": "Poison_crazy2_4",
+"2495385837": "Firecracker_crazy_1_projectile",
+"2499866860": "FireballSpell_chaos_meteor_child_5",
+"2500470221": "LogProjectile_crazy2",
+"2505939599": "Poison_crazy2_5",
+"2512827642": "Zap_EV1_SpawnAOE_medium",
+"2516644479": "FireballSpell_chaos_meteor_child_4",
+"2522717218": "Poison_crazy2_6",
+"2533240838": "Miner_crazy_1_aeo",
+"2534249305": "BarbLogHeroProjectileRolling",
+"2539313799": "Lightning_crazy3_projectile",
+"2539494837": "Poison_crazy2_7",
+"2550199717": "FireballSpell_chaos_meteor_child_6",
+"2556272456": "Poison_crazy2_8",
+"2566835068": "VoodooProjectile_crazy_2",
+"2583612687": "VoodooProjectile_crazy_3",
+"2603129653": "IceWizardHeroProjectile",
+"2614052818": "MinionHorde_EV1_spit",
+"2614470570": "GoblinQueenProjectile",
+"2617167925": "VoodooProjectile_crazy_1",
+"2638261867": "BarbarianRageEvoAeO",
+"2640711038": "BattleHealerSpawnHealArea",
+"2646994783": "Event_HolidayFeast_AEO",
+"26479060": "TombstoneHero_Monster_Death_AEO",
+"2650315711": "BushStatic_Middle",
+"267228974": "SuperKnight_ShieldAEO",
+"2676416751": "SkeletonBalloon_chaos_1_controler",
+"2677541647": "Event_Global_Rage_Setup",
+"2681389206": "MergeMaidenProjectile_Mounted",
+"2691518613": "RamRider_crazy_1_bola",
+"2696413867": "Princess_EV1_ProjectileDeco",
+"2700158104": "BarbLogProjectileRolling_crazy3",
+"2706593628": "HealSpirit_Aeo_2_enemy_damage",
+"2708359170": "GoblinDemolisherProjectile_1",
+"2710104732": "FireballSpell_chaos_meteor_impact",
+"2734152640": "ValkyrieHero_AEO",
+"2736067159": "ChefTower_pancake_projectile",
+"2745593495": "ElectroSpiritProjectile_crazy_2",
+"2754815300": "RocketSpell_crazy_3",
+"275851837": "IceWizardColdHero",
+"2762371114": "ElectroSpiritProjectile_crazy_1",
+"2773685159": "HealSpiritProjectile_2",
+"2780738542": "Archer_EV1_ArrowDoubleDamage",
+"2781905882": "Cannon_crazy_2_projectile",
+"2784688452": "xbow_projectile_crazy_3",
+"2788370538": "RocketSpell_crazy_1",
+"2789421447": "electro_wizard_crazy_1_lightning_1",
+"2790462778": "HealSpiritProjectile_1",
+"2801466071": "xbow_projectile_crazy_2",
+"2811959153": "BombTowerExplosion",
+"2812531804": "LogicProjectileRolling_crazy_3_dummy",
+"2818243690": "xbow_projectile_crazy_1",
+"2826993136": "GoblinCurse",
+"283318005": "SnowballSpell_EV1_Rolling",
+"286292948": "GiantBuffProjectile_2",
+"2869771643": "BattleHealer_crazy_1_dummy_aeo",
+"2884787371": "IceWizardCold_crazy_1",
+"2887878456": "ElectroWizard_chaos_hands_of_lightning_lightning_spell",
+"2897836904": "RageBarbarianEvoDummyForSpawn",
+"2901564990": "IceWizardCold_crazy_2",
+"2918342609": "IceWizardCold_crazy_3",
+"2945040626": "WallbreakerMiniProjectile",
+"294769891": "Valkyrie_crazy_2_axe",
+"2961610551": "Princess_EV1_DeathFreeze_Damage",
+"2985338401": "GiantEvoRage4",
+"2985793400": "Lightning_crazy3_extra_projectile",
+"2993075432": "Zap_crazy1_dummy_crown_tower_aeo",
+"2997154821": "GoblinQueenSecondaryTowerProjectile",
+"2999627205": "GiantBuffProjectile",
+"3000579373": "Zap_EV1",
+"3002116020": "GiantEvoRage3",
+"3017087246": "BattleHealerSpawnHeal_chaos_3",
+"3018893639": "GiantEvoRage2",
+"3026460246": "LogicProjectileRolling_crazy_1_dummy",
+"303070567": "GiantBuffProjectile_3",
+"3035671258": "GiantEvoRage1",
+"3035822754": "HealSpiritProjectile_1_dummy_aeo",
+"3091892903": "RocketSpell_crazy_1_bounce",
+"3092120704": "Event_Global_Heal_Setup",
+"3093447411": "ChampionGuardCleave",
+"3106490674": "WizardHeroAbilityProjectile",
+"3113700392": "IceGolemiteHero_Slow_AEO",
+"3124926596": "EliteArcherHero_Ability_Power_Shot_Projectile_Middle",
+"3126315794": "GiantEvoRageBase",
+"3133879147": "IceSpiritsProjectile_crazy1",
+"3141376516": "GoblinCurseBase_2",
+"3150656766": "IceSpiritsProjectile_crazy2",
+"3158154135": "GoblinCurseBase_3",
+"3159342803": "MusketeerTurret_Projectile",
+"3163341217": "RoyalHogs_crazy_2_projectile",
+"3180875468": "ThreeMusketeer_Rework_Projectile",
+"3188524676": "Musketeer_crazy_3_Projectile_Primary",
+"3191709373": "GoblinCurseBase_1",
+"3194272763": "LoveBuffAOE",
+"3218276659": "ArrowsSpell_crazy2_first_projectile",
+"3223142161": "SkeletonBalloonEvoDummyAeO_DEATH",
+"3270165141": "Golem_crazy_1_deflect_aeo",
+"3274348158": "BabyDragon_EV1_wind_aeo",
+"3288326569": "MegaMinionSpit_DoubleDamage",
+"3307529228": "HunterProjectile_crazy_2",
+"3308507826": "SpearGoblinGiantProjectile",
+"3315209669": "Gift_Delivery_Projectile",
+"3322769400": "RoyalDeliveryProjectile_crazy_1",
+"3323241904": "BoostAOE_Event_LoveBuff",
+"3324306847": "HunterProjectile_crazy_3",
+"3356324638": "RoyalDeliveryProjectile_crazy_3",
+"3357862085": "HunterProjectile_crazy_1",
+"3364140408": "BlowdartGoblin_crazy_1_projectile",
+"336625805": "GiantBuffProjectile_1",
+"3373102257": "RoyalDeliveryProjectile_crazy_2",
+"3377862691": "MortarProjectile_EV1_crazy_1",
+"3393979876": "Hunter_EV1_bear_trap_projectile",
+"3394640310": "MortarProjectile_EV1_crazy_2",
+"3397344675": "Lightning_crazy2_aeo",
+"3406520124": "BabyDragon_evo_projectile",
+"3411417929": "MortarProjectile_EV1_crazy_3",
+"3417761189": "SkeletonBalloonEvoDummyAeO_EXTRA",
+"3435653442": "EliteArcherHero_arrow_projectile",
+"3441905899": "BlowdartGoblinEvoProjectile",
+"3459002866": "Archer_EV1_Arrow",
+"3480491737": "Firecracker_crazy_1_projectile_explosion",
+"3480695698": "MegaMinion_crazy_1_projectile",
+"3488249715": "Furnace_Rework_Projectile",
+"3502267568": "Bowler_crazy_2_projectile",
+"3506641406": "Zap_crazy1_dummy_troops_aeo",
+"351435882": "Mortar_crazy_2_projectile",
+"3520159213": "MinionGiant_Projectile",
+"3547637804": "SnowballSpell_EV1_Rolling_after_first_capture",
+"3554385088": "GiantSkeletonExplosion",
+"3566233694": "CannoneerProjectile_AoE",
+"3570584125": "WizardHero_DamageAEO",
+"3579120779": "RoyalGiantProjectile_crazy_1",
+"3579694033": "BattleHealerHeal_chaos_3",
+"3605591870": "electro_wizard_chaos_hands_of_lightning",
+"3612676017": "RoyalGiantProjectile_crazy_3",
+"3617324463": "ElectroWizardHeroZap",
+"3618726847": "DarkMagicAOE",
+"3630615245": "AxeManProjectile_SpookyChess",
+"3630983127": "AxeMan_EV1_Projectile_Strong2",
+"3633635148": "WizardHero_MiniTornadoAEO",
+"3647760746": "AxeMan_EV1_Projectile_Strong1",
+"3649227639": "Princess_EV1_projectile_aeo",
+"3653070442": "GoblinDemolisherDeathProjectile",
+"3655708142": "Valkyrie_MiniTornado_EV1",
+"3666681883": "GoblinDrillDamageArea",
+"3677734332": "VineSpellBottle",
+"3703800829": "EarthquakeHiddenDamage",
+"3705606934": "AOE_goblinstein_ability",
+"3719646313": "GiantHero_LandingAEO",
+"372631755": "AxeMan_EV1_Projectile_Normal",
+"3730920515": "Furnace_crazy_2_Spawn_ElectroSpirit_Projectile",
+"3744698693": "Archer_crazy_3_projectile",
+"3751584471": "MusketeerProjectile_crazy1",
+"3765135846": "Wizard_EV1_Projectile",
+"3768362090": "MusketeerProjectile_crazy2",
+"3771194855": "SuspiciousBush_DummyAEO_Crazy1",
+"3772870319": "AngryBarbarian_EV1_RangedProjectile",
+"377719979": "Bowler_crazy_1_projectile",
+"3777384408": "RageBarbarianDummyForSpawn",
+"3781775386": "electro_wizard_crazy_2_lightning_1",
+"3782760620": "SkeletonBalloonExplosion",
+"3782818131": "Event_Global_Clone_Setup",
+"3787972474": "SuspiciousBush_DummyAEO_Crazy2",
+"3804750093": "SuspiciousBush_DummyAEO_Crazy3",
+"3809566998": "Skeleton_chaos_1_aeo_controller",
+"3832527016": "Cannon_crazy_1_spawn_mini_cannon_cart_projectile",
+"3839283746": "Hunter_EV1_shotgun_projectile",
+"384322261": "Event_Global_Lightning_Projectile",
+"3879581408": "ElectroWizardProjectile_crazy_1",
+"3881926177": "IceGolemiteHero_Death_Aeo",
+"3885584562": "Furnace_crazy_2_Spawn_IceSpirit_Projectile",
+"388686531": "IceGolemiteDeathArea",
+"3888601192": "IceGolemiteHero_Damage_AEO",
+"3913136646": "ElectroWizardProjectile_crazy_3",
+"3926187240": "ronin_crazy_2_deflect_aeo",
+"3926731502": "Princess_EV1_Projectile",
+"3927586892": "GoblinBarrelSpell_crazy3",
+"3935024778": "Zap_crazy1_dummy",
+"3944270996": "goblin_machine_rocket_target_signal",
+"3944364511": "GoblinBarrelSpell_crazy2",
+"3954436948": "LogProjectileRolling_crazy2",
+"3961142130": "GoblinBarrelSpell_crazy1",
+"3967723237": "GoblinRocketSpell",
+"3971214567": "LogProjectileRolling_crazy3",
+"4004769805": "LogProjectileRolling_crazy1",
+"4006524662": "Furnace_Evolution_Projectile",
+"4032081219": "IceSpiritsProjectile_EV1",
+"4036124682": "BarbLogHeroProjectileReRolling",
+"4040619960": "Event_Global_Lightning_Setup",
+"4045537666": "ClanWarsTowerBombArea",
+"4058449089": "Princess_EV1_DeathFreeze",
+"4062710128": "DummyZap_EV1_Visual",
+"4069928583": "Ghost_EV1_Summon_Spawn_Area",
+"407690647": "AxeManProjectile_crazy_1",
+"4127993453": "Lightning_crazy1_projectile",
+"4133291585": "Knight_hero_TauntAEO",
+"4137782218": "Musketeer_EV1_snipe_projectile",
+"415169431": "Dummy_Vines_AeO_crazy_1",
+"4158973104": "Musketeer_crazy_3_Projectile_Scatter",
+"4170420554": "PhoenixFireball_crazy",
+"4187385272": "SnowballSpell_crazy_1",
+"4188205387": "ZapMachineProjectile_crazy_1",
+"4216634996": "VoodooHog_crazy_2_aeo",
+"421926035": "BabyDragon_crazy_1_Spawn_Projectile",
+"4220940510": "SnowballSpell_crazy_3",
+"423110394": "PhoenixFireball_chaos_2",
+"4237718129": "SnowballSpell_crazy_2",
+"4243775202": "FireballSpell_chaos_meteor_grandchild",
+"424468266": "AxeManProjectile_crazy_2",
+"4268963711": "BlowdartGoblinEvoProjectile_Special",
+"4270528830": "Cannon_EV1_barrage_aeo_JULIO",
+"4270794172": "SkeletonBalloonEvoDummyAeO",
+"4288710640": "electro_dragon_ev1_lightning_1",
+"43633144": "GoblinBarrelSpell_EV1",
+"439888013": "PhoenixFireball_chaos_3",
+"44076201": "electro_dragon_ev1_lightning_2",
+"441662165": "Earthquake_crazy1_path",
+"455200077": "Princess_EV1_FreezeProjectile",
+"49999035": "DarkPrinceHero_Mount_Spawn_Damage",
+"501578075": "MagicBombExplosion",
+"530968230": "Wizard_hero_ground_projectile",
+"534565307": "BlowDartPoisonAeO_midDamage",
+"535181410": "AngryBarbarian_EV1_RageAEO",
+"555935763": "WarmAOE",
+"556754018": "Event_Heal",
+"566501655": "Zap_crazy1_copy",
+"599735103": "ArrowsSpell_crazy1",
+"602421625": "GoblinMachine_crazy_3Projectile",
+"610376843": "RoyalHog_EV1_Landing_Damage_Area",
+"616512722": "ArrowsSpell_crazy2",
+"626194866": "Event_Global_Lightning_Charge1",
+"641101355": "Tornado_crazy1",
+"656976220": "BarbLogHeroProjectile",
+"657878974": "Tornado_crazy2",
+"661637344": "SpearGoblinGiant_Sparkies_ZapMachineProjectile",
+"674656593": "Tornado_crazy3",
+"681969886": "bowler_chaos_1_fireball",
+"69482978": "MovingCannonProjectile_crazy_3",
+"700797213": "Furnace_EV1_Spawn_Spirit_Projectile",
+"701259767": "GoblinBarrelSpell_EV1_Decoy",
+"710761686": "LogProjectileRolling_crazy3_backwards",
+"722114660": "DummySpawnLittlePrinceGuard",
+"733621596": "dead_goblinstein",
+"737088471": "Graveyard_rework",
+"751058814": "Cannon_EV1_barrage_aeo_slow",
+"757424318": "BombSkeletonProjectile_2_EV1",
+"793904666": "GoblinMachine_crazy_2Projectile",
+"811386747": "Tornado_crazy1_zap",
+"811940603": "Event_Global_Invisibility",
+"814942404": "BlowDartPoisonAeO_baseDamage",
+"856278373": "SkeletonTrooper_Landing_AEO",
+"860344804": "Musketeer_EV1_normal_projectile",
+"878349273": "Cannon_crazy_2_fiery_aeo",
+"933941762": "SuperIceGolemiteDeathArea",
+"934022956": "Poison_crazy3",
+"947461228": "Princess_EV1_FreezeProjectileDeco",
+"950800575": "Poison_crazy2",
+"967562409": "chr_wizardProjectile_crazy3",
+"967578194": "Poison_crazy1",
+"983604476": "BarbLogProjectile_crazy2_controller_aeo"
+}
+}

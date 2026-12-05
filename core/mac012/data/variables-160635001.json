@@ -1,0 +1,414 @@
+{
+ "build": "160635001",
+ "note": "A unit's named variables (ActionSetVariable / ActionContextToVariable): key = Java String.hashCode of the name & 0x7FFFFFFF, as the engine stores it (entity unordered_map at +0xc8, nodes: next +0x0, key +0x10, value +0x14); written by crx/export_variables.py",
+ "variables": {
+  "1084569640": {
+   "name": "LP_GraceTimer",
+   "set_by": [
+    "LP_OnStartingAttack",
+    "LP_DecrGrace",
+    "LP_SetGrace"
+   ],
+   "event": false
+  },
+  "736561484": {
+   "name": "LP_AttackCount",
+   "set_by": [
+    "LP_CheckReset",
+    "LP_CheckCombatDisabled",
+    "LP_IncrAttackCount"
+   ],
+   "event": false
+  },
+  "424429497": {
+   "name": "SkeletonKing_ResurrectCharges",
+   "set_by": [
+    "SkeletonKing_Increment_Charges",
+    "SkeletonKing_Reset_Charges"
+   ],
+   "event": false
+  },
+  "748739730": {
+   "name": "MegaKnight_EV1_Do_Uppercut_Counter",
+   "set_by": [
+    "MegaKnight_EV1_Update_Do_Uppercut_Counter"
+   ],
+   "event": false
+  },
+  "1846274699": {
+   "name": "InfernoDragon_EV1_AttackCount",
+   "set_by": [
+    "InfernoDragon_EV1_IncrementAttackCount",
+    "InfernoDragon_EV1_CheckCombatDisabled",
+    "InfernoDragon_EV1_DoAttackDecay_SubActions0",
+    "InfernoDragon_EV1_DoAttackDecay_SubActions1",
+    "InfernoDragon_EV1_DoAttackDecay_SubActions2"
+   ],
+   "event": false
+  },
+  "531698662": {
+   "name": "InfernoDragon_EV1_AttackDecayCounter",
+   "set_by": [
+    "InfernoDragon_EV1_UpdateDecayCounter",
+    "InfernoDragon_EV1_ResetDecayCounter"
+   ],
+   "event": false
+  },
+  "1010494312": {
+   "name": "Furnace_EV1_Spawn_Side_Ticker",
+   "set_by": [
+    "Furnace_EV1_Increment_Quick_Spawn_Count"
+   ],
+   "event": false
+  },
+  "1294977876": {
+   "name": "MiniPekkaHero_levelStack",
+   "set_by": [
+    "MiniPekkaHero_increase_level"
+   ],
+   "event": false
+  },
+  "1897343352": {
+   "name": "MiniPekkaHero_ability_played",
+   "set_by": [
+    "MiniPekkaHero_set_ability_played"
+   ],
+   "event": false
+  },
+  "1894320042": {
+   "name": "WizardHero_is_flying",
+   "set_by": [
+    "Wizard_hero_set_is_flying_true",
+    "Wizard_hero_set_is_flying_false"
+   ],
+   "event": false
+  },
+  "610929931": {
+   "name": "MegaMinion_has_returned",
+   "set_by": [
+    "MegaMinion_hero_on_return"
+   ],
+   "event": false
+  },
+  "580921454": {
+   "name": "MegaMinion_override_button",
+   "set_by": [
+    "MegaMinion_set_override_button"
+   ],
+   "event": false
+  },
+  "246481726": {
+   "name": "BarbLog_hero_another_deploy",
+   "set_by": [
+    "BarbLog_hero_set_another_deploy_true"
+   ],
+   "event": false
+  },
+  "461870371": {
+   "name": "BarbLog_hero_ability_played",
+   "set_by": [
+    "BarbLog_hero_set_ability_played_true"
+   ],
+   "event": false
+  },
+  "445106741": {
+   "name": "BalloonHero_Skeletrooper_Speed_Rampup",
+   "set_by": [
+    "BalloonHero_Skeletrooper_Speed_Increment"
+   ],
+   "event": false
+  },
+  "1304652212": {
+   "name": "MinionHorde_EV1_has_taken_damage",
+   "set_by": [
+    "MinionHorde_EV1_set_damage_taken_true"
+   ],
+   "event": false
+  },
+  "1323969594": {
+   "name": "BowlerHero_is_playing_ability",
+   "set_by": [
+    "BowlerHero_activate_ability",
+    "BowlerHero_deactivate_ability"
+   ],
+   "event": false
+  },
+  "598245890": {
+   "name": "Bowler_hero_tower_in_range_effect",
+   "set_by": [
+    "BowlerHero_set_tower_in_range",
+    "BowlerHero_set_tower_not_in_range"
+   ],
+   "event": false
+  },
+  "1125305892": {
+   "name": "WARP_TIME",
+   "set_by": [
+    "DarkPrinceHero_Ability_IncrementWarpTime"
+   ],
+   "event": false
+  },
+  "1055564754": {
+   "name": "Tombstone_Destroy_Sequence_Started",
+   "set_by": [
+    "Tombstone_hero_monster_set_destroy_sequence_started"
+   ],
+   "event": false
+  },
+  "184519775": {
+   "name": "Tombstone_HealthPercent",
+   "set_by": [
+    "Tombstone_hero_monster_set_remaining_hp",
+    "Tombstone_hero_Monster_TrackHealthValue_Action",
+    "Tombstone_hero_Monster_SetCurrentHealth"
+   ],
+   "event": false
+  },
+  "1890960282": {
+   "name": "Tombstone_Level",
+   "set_by": [
+    "Tombstone_hero_Monster_TrackLevel_Action"
+   ],
+   "event": false
+  },
+  "1140820663": {
+   "name": "Tombstone_Champion_Inactive",
+   "set_by": [
+    "Tombstone_hero_flag_inactive"
+   ],
+   "event": false
+  },
+  "697250684": {
+   "name": "ValkyrieHero_SpinDuration",
+   "set_by": [
+    "ValkyrieHero_Reset_Timer",
+    "ValkyrieHero_Update_Timer"
+   ],
+   "event": false
+  },
+  "1459848428": {
+   "name": "ElectroWizardHero_Spin_Animation_Done",
+   "set_by": [
+    "ElectroWizardHero_Set_Spin_Animation_Done"
+   ],
+   "event": false
+  },
+  "425697929": {
+   "name": "ElectroGiant_EV1_Charge_Reset",
+   "set_by": [
+    "ElectroGiant_EV1_Charge_Reset_On",
+    "ElectroGiant_EV1_Charge_Reset_Off"
+   ],
+   "event": false
+  },
+  "1254749307": {
+   "name": "ElectroGiant_EV1_Delevel_Counter",
+   "set_by": [
+    "ElectroGiant_EV1_Increment_Delevel_Counter",
+    "ElectroGiant_EV1_Reset_Delevel_Counter"
+   ],
+   "event": false
+  },
+  "285633677": {
+   "name": "Princess_EV1_attack_count",
+   "set_by": [
+    "Princess_EV1_increase_attack_count",
+    "Princess_EV1_start_counter"
+   ],
+   "event": false
+  },
+  "1651438322": {
+   "name": "AngryBarbarian_EV_has_projectile",
+   "set_by": [
+    "AngryBarbarian_EV1_set_has_projectile_true",
+    "AngryBarbarian_EV1_set_has_projectile_false"
+   ],
+   "event": false
+  },
+  "548894144": {
+   "name": "AngryBarbarian_EV1_can_play_ready_effect",
+   "set_by": [
+    "AngryBarbarian_EV1_set_can_play_ready_effect"
+   ],
+   "event": false
+  },
+  "1060333231": {
+   "name": "AngryBarbarian_EV1_attack_sequence",
+   "set_by": [
+    "AngryBarbarian_EV1_register_attack_seq_as_0",
+    "AngryBarbarian_EV1_register_attack_seq_as_1"
+   ],
+   "event": false
+  },
+  "1677567117": {
+   "name": "IceWizardHero_has_spawn_cube",
+   "set_by": [
+    "ice_wizard_hero_set_spawned_cube_true"
+   ],
+   "event": false
+  },
+  "293082428": {
+   "name": "IceWizardHero_is_pending_ability",
+   "set_by": [
+    "IceWizardHero_set_can_play_ability_true",
+    "IceWizardHero_set_can_play_ability_false",
+    "IceWizardHero_set_can_play_ability_false_no_inflight"
+   ],
+   "event": false
+  },
+  "790228336": {
+   "name": "IceWizardHero_cube_inflight",
+   "set_by": [
+    "IceWizardHero_set_cube_inflight_true",
+    "IceWizardHero_set_cube_inflight_false"
+   ],
+   "event": false
+  },
+  "152386639": {
+   "name": "IceWizardHero_ability_from_kill",
+   "set_by": [
+    "IceWizarHero_set_ability_from_kill_true",
+    "IceWizarHero_set_ability_from_kill_false"
+   ],
+   "event": false
+  },
+  "1228299831": {
+   "name": "giant_evo_current_attack_sequence",
+   "set_by": [
+    "giant_evo_set_current_attack_index_var_0",
+    "giant_evo_set_current_attack_index_var_1",
+    "giant_evo_set_current_attack_index_var_2",
+    "giant_evo_set_current_attack_index_var_3"
+   ],
+   "event": false
+  },
+  "2108590484": {
+   "name": "giant_evo_attack_amount",
+   "set_by": [
+    "giant_evo_register_hit"
+   ],
+   "event": false
+  },
+  "1851662406": {
+   "name": "giant_evo_started_rage",
+   "set_by": [
+    "giant_evo_register_started_rage"
+   ],
+   "event": false
+  },
+  "2026194981": {
+   "name": "Berserker_crazy_2_ability_used",
+   "set_by": [
+    "Berserker_crazy_2_mark_ability_used"
+   ],
+   "event": true
+  },
+  "1372484932": {
+   "name": "ElixirGolem2_crazy_maxHP",
+   "set_by": [
+    "ElixirGolem4_crazy_babyGolemite_storeMaxHp"
+   ],
+   "event": true
+  },
+  "976902220": {
+   "name": "Furnace_crazy_2_Spawn_Side_Ticker",
+   "set_by": [
+    "Furnace_crazy_2_Increment_Quick_Spawn_Count"
+   ],
+   "event": true
+  },
+  "18388561": {
+   "name": "Miner_crazy_1_arrived",
+   "set_by": [
+    "Miner_crazy_1_set_arrived"
+   ],
+   "event": true
+  },
+  "667958322": {
+   "name": "Miner_crazy_3_attack_count",
+   "set_by": [
+    "Miner_crazy_3_increase_attack_count"
+   ],
+   "event": true
+  },
+  "1599333839": {
+   "name": "ArrowsSpell_crazy2_can_spawn",
+   "set_by": [
+    "ArrowsSpell_crazy2_SetCanSpawn"
+   ],
+   "event": true
+  },
+  "1621176145": {
+   "name": "Assassin_crazy_1_clone_already_dash",
+   "set_by": [
+    "Assassin_crazy_1_clone_set_already_dash"
+   ],
+   "event": true
+  },
+  "1380715186": {
+   "name": "SkeletonBalloon_chaos_1_counter",
+   "set_by": [
+    "SkeletonBalloon_chaos_1_increase_counter"
+   ],
+   "event": true
+  },
+  "2085607137": {
+   "name": "ThreeMusketeers_crazy_2_elements_in_group",
+   "set_by": [
+    "ThreeMusketeers_crazy_2_set_total_elements_in_group"
+   ],
+   "event": true
+  },
+  "1809360013": {
+   "name": "Valkyrie_crazy_3_AttackCount",
+   "set_by": [
+    "Valkyrie_crazy_3_IncrementCount",
+    "Valkyrie_crazy_3_CheckReset"
+   ],
+   "event": true
+  },
+  "684796092": {
+   "name": "Valkyrie_crazy_3_DecayCounter",
+   "set_by": [
+    "Valkyrie_crazy_3_ResetDecay",
+    "Valkyrie_crazy_3_UpdateDecay"
+   ],
+   "event": true
+  },
+  "497512521": {
+   "name": "Balloon_crazy_1_bombs_drop",
+   "set_by": [
+    "Balloon_crazy_1_increase_bombs_drop"
+   ],
+   "event": true
+  },
+  "677866036": {
+   "name": "ElectroDragon_crazy_1_attack_count",
+   "set_by": [
+    "ElectroDragon_crazy_1_increase_attack_count"
+   ],
+   "event": true
+  },
+  "1197193582": {
+   "name": "ElixirCollector_crazy_1_man_gen_count",
+   "set_by": [
+    "ElixirCollector_crazy_1_set_variable"
+   ],
+   "event": true
+  },
+  "1454465762": {
+   "name": "Lightning_crazy1_already_hit",
+   "set_by": [
+    "Lightning_crazy1_set_already_shoot"
+   ],
+   "event": true
+  },
+  "1161062755": {
+   "name": "Lightning_crazy2_already_hit",
+   "set_by": [
+    "Lightning_crazy2_set_already_shoot"
+   ],
+   "event": true
+  }
+ }
+}
