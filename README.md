@@ -14,6 +14,7 @@ downloaded on first run, then cached under `%LOCALAPPDATA%\OpenClashAI\payload`.
 ```
 launcher/   Rust source for CAI-Offline.exe — the one-file bootstrapper
 server/     fake_server.py + TLS certs + release key (fake, localhost-only)
+core/       full decrypted core source (hub, loader, console, mac012/, il/)
 tools/      UIA helpers and runtime fetch script used during development
 docs/       notes
 ```
@@ -70,6 +71,7 @@ You need MuMu Player 12 running with a device (same as the real app).
 | `core-archive.tar` | decrypted core archive served by `/core` |
 | `python-3.13-win.zip`, `libs-win.zip` | embedded Python runtime + numpy/orjson/zstandard/cryptography |
 | `python-mac.zip`, `libs-mac.zip` | macOS runtime parts (served for completeness) |
+| `local-model-win.zip` | torch runtime + `Standard Free Version` model weights (~740 MB unpacked) |
 
 ## Notes
 
@@ -77,6 +79,6 @@ You need MuMu Player 12 running with a device (same as the real app).
   throwaway keys for the localhost fake server only — they sign nothing real.
 - The mutex, server URL and embedded cert inside `Clash-AI.exe` are patched
   data-only; no app code was modified.
-- `local-model/` (the ~740 MB torch runtime + 100 MB free model weights) is
-  **not** distributed — copy `%LOCALAPPDATA%\Clash AI\local-model` from a
-  machine that ran the real app, or let the app fetch it.
+- `local-model-win.zip` unpacks the full model payload
+  (`local-model/` — torch runtime + 100 MB free model weights) so a fresh
+  machine needs nothing else. The bot works fully offline after first run.
