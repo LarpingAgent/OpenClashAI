@@ -25,27 +25,25 @@ fn clashai_root() -> PathBuf {
     local_appdata().join("Clash AI")
 }
 
-fn run_quiet(args: &[&str]) -> bool {
-    for curl in ["curl.exe", "curl"] {
-        if Command::new(curl)
-            .args(&args[1..])
-            .arg("--silent")
-            .arg("--show-error")
-            .arg("--fail")
-            .arg("--location")
-            .arg("--retry")
-            .arg("3")
-            .stdin(Stdio::null())
-            .stdout(Stdio::null())
-            .stderr(Stdio::null())
-            .status()
-            .map(|s| s.success())
-            .unwrap_or(false)
-        {
-            return true;
-        }
+fn tar() -> &'static str {
+    // bsdtar in System32 reads zip; a GNU tar earlier on PATH does not
+    let sys = r"C:\Windows\System32\tar.exe";
+    if Path::new(sys).is_file() {
+        sys
+    } else {
+        "tar.exe"
     }
-    false
+}
+
+fn run_quiet(args: &[&str]) -> bool {
+    Command::new(args[0])
+        .args(&args[1..])
+        .stdin(Stdio::null())
+        .stdout(Stdio::null())
+        .stderr(Stdio::null())
+        .status()
+        .map(|s| s.success())
+        .unwrap_or(false)
 }
 
 fn download(url: &str, dest: &Path) -> bool {
@@ -109,9 +107,10 @@ fn ensure_payload(payload: &Path) -> bool {
             eprintln!("could not download server-bundle.zip");
             return false;
         }
+        let _ = fs::create_dir_all(&srv_dir);
         let srv_s = srv_dir.to_string_lossy().to_string();
         let bundle_s = bundle.to_string_lossy().to_string();
-        if !run_quiet(&["tar.exe", "-xf", &bundle_s, "-C", &srv_s]) {
+        if !run_quiet(&[tar(), "-xf", &bundle_s, "-C", &srv_s]) {
             eprintln!("could not unpack server-bundle.zip");
             return false;
         }
@@ -140,11 +139,11 @@ fn ensure_runtime(root: &Path) -> bool {
     let sp_s = rt.join("Lib").join("site-packages").to_string_lossy().to_string();
     let py_s = py_zip.to_string_lossy().to_string();
     let libs_s = libs_zip.to_string_lossy().to_string();
-    if !run_quiet(&["tar.exe", "-xf", &py_s, "-C", &rt_s]) {
+    if !run_quiet(&[tar(), "-xf", &py_s, "-C", &rt_s]) {
         eprintln!("failed to unpack python runtime");
         return false;
     }
-    if !run_quiet(&["tar.exe", "-xf", &libs_s, "-C", &sp_s]) {
+    if !run_quiet(&[tar(), "-xf", &libs_s, "-C", &sp_s]) {
         eprintln!("failed to unpack python libraries");
         return false;
     }
