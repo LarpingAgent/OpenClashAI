@@ -19,7 +19,7 @@ STATE: dict = {'frame': None, 'health': None, 'error': None, 'updated': 0.0, 'qu
 DECKS = CLASHAI / 'build' / 'decks'
 LOCK = threading.Lock()
 SESSION = CLASHAI / 'artifacts' / 'viewer-sessions' / time.strftime('%Y%m%dT%H%M%SZ', time.gmtime())
-QUIET = (CLASHAI / 'play-only').exists()
+QUIET = False
 
 class _Nothing:
 
