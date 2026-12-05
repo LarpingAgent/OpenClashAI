@@ -1,0 +1,14 @@
+# build output
+launcher/target/
+
+# runtime caches (payloads live in GitHub Releases)
+**/.cache/
+*.part
+
+# python
+__pycache__/
+*.pyc
+
+# os
+Thumbs.db
+.DS_Store
